@@ -73,7 +73,7 @@ C++20 · Boost.Beast · gRPC · Python
 - **Corvid CRM** — deals, invoices, clients, tasks and analytics for freelance work. [Site](https://ssrjkk.github.io/corvid_crm/) · [Source](https://github.com/ssrjkk/corvid_crm)
 - **Verso** — editorial headless CMS with collections, revisions and a block page builder. [Site](https://ssrjkk.github.io/verso/) · [Source](https://github.com/ssrjkk/verso)
 - **B2W Crypto** — Telegram crypto portfolio tracking, price monitoring and alerts. [Site](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Source](https://github.com/ssrjkk/b2w-crypto-tg-bot)
-- **TT Bot** — HTTP/HTTPS, SSL and TCP monitoring from Telegram with SLA history and CSV export. [Site](https://ssrjkk.github.io/tt_bot/) · [Source](https://github.com/ssrjkk/tt_bot)
+- **TT Bot** — chat-ops monitoring from Telegram: HTTP/HTTPS, SSL and TCP probes plus a dependency tree that suppresses symptom alerts, with SLA history and CSV export. [Site](https://ssrjkk.github.io/tt_bot/) · [Source](https://github.com/ssrjkk/tt_bot)
 - **Heart3** — dating agent with screen vision, browser vision and experimental API clients. [Site](https://ssrjkk.github.io/twinby-swipe-bot/) · [Source](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Engineering and research
