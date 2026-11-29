@@ -24,7 +24,7 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 
 ## Продукты и боты
 
-- **Bothive** — оркестрация ботов на BullMQ, песочница сценариев и Prometheus. [Сайт](https://ssrjkk.github.io/bothive/) · [Код](https://github.com/ssrjkk/bothive)
+- **BotHive** — оркестрация ботов на BullMQ, песочница сценариев и Prometheus. [Сайт](https://ssrjkk.github.io/bothive/) · [Код](https://github.com/ssrjkk/bothive)
 - **Tippy** — USDC-экономика в Telegram: чаевые, донаты, рынки и Base Mini App. [Бот](https://t.me/tippy_on_base_bot) · [Сайт](https://tippy-egi.pages.dev/) · [Код](https://github.com/ssrjkk/tippy-on-base)
 - **Drafter** — AI QA-ассистент в браузере: планы, кейсы, код автоматизации и баг-репорты. [Сайт](https://ssrjkk.github.io/drafter/) · [Код](https://github.com/ssrjkk/drafter)
 - **EZOffer** — автоматизация поиска работы на hh.ru. [Сайт](https://ssrjkk.github.io/ezzoffer/) · [Бот](https://t.me/ezzoffer_bot) · [Код](https://github.com/ssrjkk/ezzoffer)
@@ -56,7 +56,7 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 - **Noema:** [Atlas](https://ssrjkk.github.io/noema/atlas.html) · [Guide](https://github.com/ssrjkk/noema/blob/main/docs/usage-guide.md) · [Whitepaper](https://github.com/ssrjkk/noema/blob/main/docs/WHITEPAPER.md)
 - **Wake:** [Whitepaper](https://github.com/ssrjkk/wake/blob/main/WHITEPAPER.md) · [Deploy](https://github.com/ssrjkk/wake/blob/main/docs/RAILWAY_DEPLOY.md)
 - **Tippy:** [Whitepaper](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/WHITEPAPER.md) · [User guide](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/USER_GUIDE.md)
-- **Bothive:** [API](https://github.com/ssrjkk/bothive/blob/main/docs/api.md) · [Deploy](https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md)
+- **BotHive:** [API](https://github.com/ssrjkk/bothive/blob/main/docs/api.md) · [Deploy](https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md)
 - **Shroud:** [Protocol](https://ssrjkk.github.io/shroud/protocol.html) · [Security](https://ssrjkk.github.io/shroud/security.html)
 - **Agent Skills:** [Architecture](https://github.com/ssrjkk/agent-skills/blob/main/docs/ARCHITECTURE.md)
 - **Mobius:** [Usage](https://github.com/ssrjkk/mobius/blob/main/docs/USAGE.md)
