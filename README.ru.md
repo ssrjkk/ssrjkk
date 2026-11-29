@@ -20,7 +20,7 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 | Wake | Volley |
 | --- | --- |
 | <img src="assets/shots/wake.jpg" width="420" alt="Wake — торговый терминал"> | <img src="assets/shots/volley.jpg" width="420" alt="Volley — HTTP load testing"> |
-| Multi-venue терминал: Lighter и Arcus, copy trading, Predict и AI-агент. [Сайт](https://wake-7k6.pages.dev) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
+| Торговый терминал: перп-рынки Lighter и Arcus, funding, copy trading, Predict и AI-агент. [Сайт](https://wake-7k6.pages.dev) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
 
 ## Продукты и боты
 
@@ -33,12 +33,12 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 - **Verso** — редакционный headless CMS с ревизиями и block page builder. [Сайт](https://ssrjkk.github.io/verso/) · [Код](https://github.com/ssrjkk/verso)
 - **B2W Crypto** — Telegram-бот для портфеля, цен и алертов. [Сайт](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Код](https://github.com/ssrjkk/b2w-crypto-tg-bot)
 - **TT Bot** — чат-ops мониторинг из Telegram: HTTP/SSL/TCP-пробы и дерево зависимостей с подавлением симптомных алертов. [Сайт](https://ssrjkk.github.io/tt_bot/) · [Код](https://github.com/ssrjkk/tt_bot)
-- **Heart3** — дейтинг-агент с UI/web vision и экспериментальными API-адаптерами. [Сайт](https://ssrjkk.github.io/twinby-swipe-bot/) · [Код](https://github.com/ssrjkk/twinby-swipe-bot)
+- **<3** — дейтинг-агент с UI/web vision и экспериментальными API-адаптерами. [Сайт](https://ssrjkk.github.io/twinby-swipe-bot/) · [Код](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Инженерия и исследования
 
 - **Agent Skills** — 120 двуязычных навыков, 20 roadmaps, руководства, CLI и Python SDK. [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
-- **Qualix** — QA-автоматизация: API, UI, load и security. [Сайт](https://ssrjkk.github.io/qualix/) · [Код](https://github.com/ssrjkk/qualix)
+- **Qualix** — автоматизация тестирования: unit, integration, API, contract, E2E и security. [Сайт](https://ssrjkk.github.io/qualix/) · [Код](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API/UI/load/DB/Kafka наборы для hh.ru, guap.ru и amoCRM. [Сайт](https://ssrjkk.github.io/qa-arsenal/) · [Код](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android/iOS автоматизация на Appium и pytest. [Сайт](https://ssrjkk.github.io/mobius/) · [Код](https://github.com/ssrjkk/mobius)
 - **Shroud** — исследовательский прототип ML над зашифрованными данными; не аудирован. [Сайт](https://ssrjkk.github.io/shroud/) · [Код](https://github.com/ssrjkk/shroud)
@@ -46,8 +46,8 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 
 ## Коммерция
 
-- **Fruktovy** — витрина фруктов и овощей с поиском, корзиной и заказом в Telegram. [Сайт](https://ssrjkk.github.io/fruktovy/) · [Код](https://github.com/ssrjkk/fruktovy)
-- **Our Jamon** — витрина деликатесов; демо-режим до подтверждения цен и оплаты. [Сайт](https://ssrjkk.github.io/our-jamon/) · [Код](https://github.com/ssrjkk/our-jamon)
+- **Фруктовая лавка** — витрина фруктов и овощей в Санкт-Петербурге: 25 позиций, поиск, корзина и заказ в Telegram. [Сайт](https://ssrjkk.github.io/fruktovy/) · [Код](https://github.com/ssrjkk/fruktovy)
+- **Наш Хамон** — витрина деликатесов; демо-режим до подтверждения цен и оплаты. [Сайт](https://ssrjkk.github.io/our-jamon/) · [Код](https://github.com/ssrjkk/our-jamon)
 
 <details>
 <summary>Документация, changelog и showcase</summary>
