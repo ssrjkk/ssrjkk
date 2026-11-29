@@ -65,7 +65,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 ## Products and bots
 
-- **Bothive** — self-hosted bot orchestration with BullMQ, sandboxed scripts and Prometheus. [Site](https://ssrjkk.github.io/bothive/) · [Source](https://github.com/ssrjkk/bothive)
+- **BotHive** — self-hosted bot orchestration with BullMQ, sandboxed scripts and Prometheus. [Site](https://ssrjkk.github.io/bothive/) · [Source](https://github.com/ssrjkk/bothive)
 - **Tippy** — USDC economy in Telegram: tips, donation pages, prediction markets and a Base Mini App. [Bot](https://t.me/tippy_on_base_bot) · [Site](https://tippy-egi.pages.dev/) · [Source](https://github.com/ssrjkk/tippy-on-base)
 - **Drafter** — browser AI QA assistant: test plans, cases, automation code and bug reports. [Site](https://ssrjkk.github.io/drafter/) · [Source](https://github.com/ssrjkk/drafter)
 - **EZOffer** — hh.ru job-search automation with vacancy matching, cover letters and Telegram alerts. [Site](https://ssrjkk.github.io/ezzoffer/) · [Bot](https://t.me/ezzoffer_bot) · [Source](https://github.com/ssrjkk/ezzoffer)
@@ -93,7 +93,7 @@ C++20 · Boost.Beast · gRPC · Python
 <details>
 <summary>All documentation, changelogs and showcases</summary>
 
-- **Bothive:** [API](https://github.com/ssrjkk/bothive/blob/main/docs/api.md) · [ADR](https://github.com/ssrjkk/bothive/blob/main/docs/adr/README.md) · [Deploy](https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md)
+- **BotHive:** [API](https://github.com/ssrjkk/bothive/blob/main/docs/api.md) · [ADR](https://github.com/ssrjkk/bothive/blob/main/docs/adr/README.md) · [Deploy](https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md)
 - **Fruktovy:** [Deploy](https://github.com/ssrjkk/fruktovy/blob/main/AGENT_DEPLOY.md)
 - **Our Jamon:** [Releases](https://github.com/ssrjkk/our-jamon/blob/main/RELEASE.md) · [Shop guide](https://github.com/ssrjkk/our-jamon/blob/main/shop/README.md)
 - **Raven:** [Security](https://ssrjkk.github.io/raven/security.html) · [Changelog](https://github.com/ssrjkk/raven/blob/main/CHANGELOG.md)
