@@ -50,9 +50,9 @@ React · FastAPI · PostgreSQL · Telegram
 [Site](https://wake-7k6.pages.dev) · [Bot](https://t.me/waketrade_bot) · [Source](https://github.com/ssrjkk/wake)
 </td>
 <td width="50%" valign="top">
-<a href="https://ssrjkk.github.io/volley/"><img src="assets/shots/volley.jpg" alt="Volley C++20 load-testing platform"></a>
+<a href="https://ssrjkk.github.io/volley/"><img src="assets/shots/volley.jpg" alt="Volley C++20 HTTP load testing"></a>
 
-**Volley — HTTP load-testing platform**
+**Volley — HTTP load testing**
 
 C++20 async core, YAML scenarios, OAuth2/mTLS/Vault, OTLP and Prometheus, plus a Python SDK.
 
@@ -74,12 +74,12 @@ C++20 · Boost.Beast · gRPC · Python
 - **Verso** — editorial headless CMS with collections, revisions and a block page builder. [Site](https://ssrjkk.github.io/verso/) · [Source](https://github.com/ssrjkk/verso)
 - **B2W Crypto** — Telegram crypto portfolio tracking, price monitoring and alerts. [Site](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Source](https://github.com/ssrjkk/b2w-crypto-tg-bot)
 - **TT Bot** — chat-ops monitoring from Telegram: HTTP/HTTPS, SSL and TCP probes plus a dependency tree that suppresses symptom alerts, with SLA history and CSV export. [Site](https://ssrjkk.github.io/tt_bot/) · [Source](https://github.com/ssrjkk/tt_bot)
-- **Heart3** — dating agent with screen vision, browser vision and experimental API clients. [Site](https://ssrjkk.github.io/twinby-swipe-bot/) · [Source](https://github.com/ssrjkk/twinby-swipe-bot)
+- **<3** — dating agent with screen vision, browser vision and experimental API clients. [Site](https://ssrjkk.github.io/twinby-swipe-bot/) · [Source](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Engineering and research
 
 - **Agent Skills** — 120 bilingual skills, 20 IT roadmaps, 25 guides, CLI and Python SDK. [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
-- **Qualix** — QA automation platform with API, UI, load and security layers. [Site](https://ssrjkk.github.io/qualix/) · [Source](https://github.com/ssrjkk/qualix)
+- **Qualix** — test automation: unit, integration, API, contract, E2E and security checks. [Site](https://ssrjkk.github.io/qualix/) · [Source](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API, UI, load, DB and Kafka suites for hh.ru, guap.ru and amoCRM. [Site](https://ssrjkk.github.io/qa-arsenal/) · [Source](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android and iOS automation with Appium, pytest and device pooling. [Site](https://ssrjkk.github.io/mobius/) · [Source](https://github.com/ssrjkk/mobius)
 - **Shroud** — research prototype for ML training over encrypted data with fhEVM and STARK proofs; not audited. [Site](https://ssrjkk.github.io/shroud/) · [Source](https://github.com/ssrjkk/shroud)
@@ -87,7 +87,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 ## Commerce
 
-- **Fruktovy** — fruit and vegetable storefront with search, basket, 3D crate builder and Telegram ordering. [Site](https://ssrjkk.github.io/fruktovy/) · [Source](https://github.com/ssrjkk/fruktovy)
+- **Fruktovy** — fruit shop storefront: 25 items, search, cart, 3D crate builder and Telegram ordering. [Site](https://ssrjkk.github.io/fruktovy/) · [Source](https://github.com/ssrjkk/fruktovy)
 - **Our Jamon** — delicatessen storefront; demo mode until prices and live payments are confirmed. [Site](https://ssrjkk.github.io/our-jamon/) · [Source](https://github.com/ssrjkk/our-jamon)
 
 <details>
@@ -108,7 +108,7 @@ C++20 · Boost.Beast · gRPC · Python
 - **Mobius:** [Usage](https://github.com/ssrjkk/mobius/blob/main/docs/USAGE.md) · [Changelog](https://github.com/ssrjkk/mobius/blob/main/CHANGELOG.md)
 - **B2W Crypto:** [API](https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/api_reference.md) · [Deploy](https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/deployment.md)
 - **TT Bot:** [Architecture](https://github.com/ssrjkk/tt_bot/blob/main/ARCHITECTURE.md)
-- **Heart3:** [Integration guide](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/AGENT_INTEGRATION_GUIDE.md) · [Security](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/SECURITY.md)
+- **<3:** [Integration guide](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/AGENT_INTEGRATION_GUIDE.md) · [Security](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/SECURITY.md)
 - **Verso:** [Decisions](https://github.com/ssrjkk/verso/blob/main/docs/DECISIONS.md) · [Deploy](https://github.com/ssrjkk/verso/blob/main/docs/DEPLOYMENT.md)
 
 </details>
