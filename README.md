@@ -34,7 +34,7 @@ An LLM proposes a solution, Z3 verifies it against formal contracts, and the can
 
 Python · Z3 · FastAPI · gRPC
 
-[Site](https://ssrjkk.github.io/noema/) · [Atlas](https://ssrjkk.github.io/noema/atlas.html) · [Guide](https://github.com/ssrjkk/noema/blob/main/docs/usage-guide.md) · [Whitepaper](https://github.com/ssrjkk/noema/blob/main/docs/WHITEPAPER.md) · [Source](https://github.com/ssrjkk/noema)
+[Site](https://ssrjkk.github.io/noema/) · [Guide](https://github.com/ssrjkk/noema/blob/main/docs/usage-guide.md) · [Whitepaper](https://github.com/ssrjkk/noema/blob/main/docs/WHITEPAPER.md) · [Source](https://github.com/ssrjkk/noema)
 </td>
 </tr>
 <tr>
