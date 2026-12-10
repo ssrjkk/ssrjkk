@@ -127,3 +127,5 @@ C++20 · Boost.Beast · gRPC · Python
 Python · TypeScript · Go · Rust · C++ · Solidity · FastAPI · aiogram · React · Node.js · PostgreSQL · Redis · Kafka · Docker · Kubernetes · GitHub Actions · Playwright · pytest · Prometheus
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [B2W Main](https://t.me/b2wmain) · [B2W Shitpost](https://t.me/+zxyfRXblOINkNjNi) · [Email](mailto:ray013lefe@gmail.com)
+
+**Made by [ssrjkk](https://github.com/ssrjkk).**
