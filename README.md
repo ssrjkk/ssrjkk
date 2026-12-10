@@ -6,9 +6,9 @@
 
 ---
 
-I build and operate web services, Telegram bots and internal tools. Python and TypeScript first, with C++, Go and Rust where the problem needs them. Every project has a live interface or bot, source code and tests.
+I build and operate web services, Telegram bots and internal tools. Python and TypeScript first, with C++, Go and Rust where the problem needs them. The hub collects public sites, demos, bots and source code, with live status where available.
 
-**22 live sites · 5 Telegram bots · screenshots from real interfaces**
+**23 project sites · 5 Telegram bots · screenshots from real interfaces**
 
 ## Featured projects
 
@@ -43,7 +43,7 @@ Python · Z3 · FastAPI · gRPC
 
 **Wake — multi-venue trading terminal**
 
-Lighter and Arcus perp markets, funding, portfolio and risk tools, copy trading, Predict and an AI agent. React frontend, FastAPI backend, Telegram bot.
+Wake web terminal: Lighter markets, funding and portfolio are available; sign-in, copy trading, Predict and the AI agent require the currently unavailable backend.
 
 React · FastAPI · PostgreSQL · Telegram
 
@@ -67,7 +67,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 - **BotHive** — self-hosted bot orchestration with BullMQ, sandboxed scripts and Prometheus. [Site](https://ssrjkk.github.io/bothive/) · [Source](https://github.com/ssrjkk/bothive)
 - **Tippy** — USDC economy in Telegram: tips, donation pages, prediction markets and a Base Mini App. [Bot](https://t.me/tippy_on_base_bot) · [Site](https://tippy-egi.pages.dev/) · [Source](https://github.com/ssrjkk/tippy-on-base)
-- **Drafter** — browser AI QA assistant: test plans, cases, automation code and bug reports. [Site](https://ssrjkk.github.io/drafter/) · [Source](https://github.com/ssrjkk/drafter)
+- **Drafter** — browser AI QA assistant: test plans, cases, automation code and bug reports. Eight providers; local requirement comparison needs no key. [Site](https://ssrjkk.github.io/drafter/) · [Source](https://github.com/ssrjkk/drafter)
 - **EZOffer** — hh.ru job-search automation with vacancy matching, cover letters and Telegram alerts. [Site](https://ssrjkk.github.io/ezzoffer/) · [Bot](https://t.me/ezzoffer_bot) · [Source](https://github.com/ssrjkk/ezzoffer)
 - **Harvest** — QA stand for EVM testnets: wallet fleet, scenarios, network health and run reports. [Site](https://ssrjkk.github.io/harvest/) · [Bot](https://t.me/harvest_testnet_bot) · [Source](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — deals, invoices, clients, tasks and analytics for freelance work. [Site](https://ssrjkk.github.io/corvid_crm/) · [Source](https://github.com/ssrjkk/corvid_crm)
@@ -89,6 +89,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 - **Fruktovy** — fruit shop storefront: 25 items, search, cart, 3D crate builder and Telegram ordering. [Site](https://ssrjkk.github.io/fruktovy/) · [Source](https://github.com/ssrjkk/fruktovy)
 - **Our Jamon** — delicatessen storefront; demo mode until prices and live payments are confirmed. [Site](https://ssrjkk.github.io/our-jamon/) · [Source](https://github.com/ssrjkk/our-jamon)
+- **Dikman’s Deli** — Website for Dikman’s Deli at Sytny Market: menu, pre-orders, office lunches and HoReCa information. [Site](https://ssrjkk.github.io/dn-s-Deli/) · [Menu](https://ssrjkk.github.io/dn-s-Deli/docs/dikmans-deli-menu.pdf) · [Source](https://github.com/ssrjkk/dn-s-Deli)
 
 <details>
 <summary>All documentation, changelogs and showcases</summary>
@@ -99,8 +100,8 @@ C++20 · Boost.Beast · gRPC · Python
 - **Raven:** [Security](https://ssrjkk.github.io/raven/security.html) · [Changelog](https://github.com/ssrjkk/raven/blob/main/CHANGELOG.md)
 - **Wake:** [Whitepaper](https://github.com/ssrjkk/wake/blob/main/WHITEPAPER.md) · [Changelog](https://github.com/ssrjkk/wake/blob/main/CHANGELOG.md) · [Deploy](https://github.com/ssrjkk/wake/blob/main/docs/RAILWAY_DEPLOY.md)
 - **Tippy:** [Whitepaper](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/WHITEPAPER.md) · [User guide](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/USER_GUIDE.md) · [Security](https://github.com/ssrjkk/tippy-on-base/blob/main/SECURITY.md)
-- **Drafter:** [Changelog](https://github.com/ssrjkk/drafter/blob/main/CHANGELOG.md) · [Security](https://github.com/ssrjkk/drafter/blob/main/SECURITY.md)
-- **EZOffer:** [About](https://ssrjkk.github.io/ezzoffer/about) · [FAQ](https://ssrjkk.github.io/ezzoffer/faq) · [Pricing](https://ssrjkk.github.io/ezzoffer/pricing)
+- **Drafter:** [Changelog](https://github.com/ssrjkk/drafter/blob/main/CHANGELOG.md) · [Security](https://github.com/ssrjkk/drafter/blob/main/SECURITY.md) · [Compare requirements](https://github.com/ssrjkk/drafter#working-copies-and-project-backups)
+- **EZOffer:** [About](https://ssrjkk.github.io/ezzoffer/about/) · [FAQ](https://ssrjkk.github.io/ezzoffer/faq/) · [Pricing](https://ssrjkk.github.io/ezzoffer/pricing/)
 - **Harvest:** [Docs](https://ssrjkk.github.io/harvest/docs.html) · [Demo](https://ssrjkk.github.io/harvest/demo.html) · [Changelog](https://github.com/ssrjkk/harvest/blob/main/CHANGELOG.md)
 - **Shroud:** [Protocol](https://ssrjkk.github.io/shroud/protocol.html) · [Security](https://ssrjkk.github.io/shroud/security.html) · [User guide](https://github.com/ssrjkk/shroud/blob/main/USER_GUIDE.md)
 - **Agent Skills:** [Architecture](https://github.com/ssrjkk/agent-skills/blob/main/docs/ARCHITECTURE.md)
@@ -110,6 +111,10 @@ C++20 · Boost.Beast · gRPC · Python
 - **TT Bot:** [Architecture](https://github.com/ssrjkk/tt_bot/blob/main/ARCHITECTURE.md)
 - **<3:** [Integration guide](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/AGENT_INTEGRATION_GUIDE.md) · [Security](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/SECURITY.md)
 - **Verso:** [Decisions](https://github.com/ssrjkk/verso/blob/main/docs/DECISIONS.md) · [Deploy](https://github.com/ssrjkk/verso/blob/main/docs/DEPLOYMENT.md)
+
+- **QA Arsenal:** [Quick Start](https://github.com/ssrjkk/qa-arsenal#quick-start)
+- **Corvid CRM:** [Русская документация](https://github.com/ssrjkk/corvid_crm/blob/main/README.ru.md)
+- **Projects hub:** [Bot docs](https://github.com/ssrjkk/ssrjkk.github.io/blob/main/bot/README.md)
 
 </details>
 

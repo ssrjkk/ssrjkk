@@ -8,7 +8,7 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Каталог-бот](https://t.me/ssrjkk_bot) · [Хаб проектов](https://ssrjkk.github.io/)
 
-22 живых сайта, 5 Telegram-ботов. Скриншоты сняты с реальных интерфейсов.
+23 сайта проектов, 5 Telegram-ботов. Скриншоты сняты с реальных интерфейсов.
 
 ## Главные проекты
 
@@ -20,13 +20,13 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 | Wake | Volley |
 | --- | --- |
 | <img src="assets/shots/wake.jpg" width="420" alt="Wake — торговый терминал"> | <img src="assets/shots/volley.jpg" width="420" alt="Volley — HTTP load testing"> |
-| Торговый терминал: перп-рынки Lighter и Arcus, funding, copy trading, Predict и AI-агент. [Сайт](https://wake-7k6.pages.dev) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
+| Веб-терминал Wake: рынки Lighter, funding и портфель доступны; для входа, копитрейдинга, Predict и AI-агента нужен сейчас недоступный backend. [Сайт](https://wake-7k6.pages.dev) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
 
 ## Продукты и боты
 
 - **BotHive** — оркестрация ботов на BullMQ, песочница сценариев и Prometheus. [Сайт](https://ssrjkk.github.io/bothive/) · [Код](https://github.com/ssrjkk/bothive)
 - **Tippy** — USDC-экономика в Telegram: чаевые, донаты, рынки и Base Mini App. [Бот](https://t.me/tippy_on_base_bot) · [Сайт](https://tippy-egi.pages.dev/) · [Код](https://github.com/ssrjkk/tippy-on-base)
-- **Drafter** — AI QA-ассистент в браузере: планы, кейсы, код автоматизации и баг-репорты. [Сайт](https://ssrjkk.github.io/drafter/) · [Код](https://github.com/ssrjkk/drafter)
+- **Drafter** — AI QA-ассистент в браузере: планы, кейсы, код автоматизации и баг-репорты. 8 провайдеров; сравнение требований без ключа. [Сайт](https://ssrjkk.github.io/drafter/) · [Код](https://github.com/ssrjkk/drafter)
 - **EZOffer** — автоматизация поиска работы на hh.ru. [Сайт](https://ssrjkk.github.io/ezzoffer/) · [Бот](https://t.me/ezzoffer_bot) · [Код](https://github.com/ssrjkk/ezzoffer)
 - **Harvest** — QA-стенд для EVM-тестнетов. [Сайт](https://ssrjkk.github.io/harvest/) · [Бот](https://t.me/harvest_testnet_bot) · [Код](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — сделки, счета, клиенты, задачи и аналитика для фриланса. [Сайт](https://ssrjkk.github.io/corvid_crm/) · [Код](https://github.com/ssrjkk/corvid_crm)
@@ -49,6 +49,8 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 - **Фруктовая лавка** — витрина фруктов и овощей в Санкт-Петербурге: 25 позиций, поиск, корзина и заказ в Telegram. [Сайт](https://ssrjkk.github.io/fruktovy/) · [Код](https://github.com/ssrjkk/fruktovy)
 - **Наш Хамон** — витрина деликатесов; демо-режим до подтверждения цен и оплаты. [Сайт](https://ssrjkk.github.io/our-jamon/) · [Код](https://github.com/ssrjkk/our-jamon)
 
+- **Дикман’s Deli** — сайт кухни на Сытном рынке: меню, предзаказ, офисные обеды и условия для HoReCa. [Сайт](https://ssrjkk.github.io/dn-s-Deli/) · [Меню](https://ssrjkk.github.io/dn-s-Deli/docs/dikmans-deli-menu.pdf) · [Код](https://github.com/ssrjkk/dn-s-Deli)
+
 <details>
 <summary>Документация, changelog и showcase</summary>
 
@@ -61,6 +63,11 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 - **Agent Skills:** [Architecture](https://github.com/ssrjkk/agent-skills/blob/main/docs/ARCHITECTURE.md)
 - **Mobius:** [Usage](https://github.com/ssrjkk/mobius/blob/main/docs/USAGE.md)
 - **Verso:** [Decisions](https://github.com/ssrjkk/verso/blob/main/docs/DECISIONS.md) · [Deploy](https://github.com/ssrjkk/verso/blob/main/docs/DEPLOYMENT.md)
+
+- **Drafter:** [Сравнение требований](https://github.com/ssrjkk/drafter#working-copies-and-project-backups)
+- **QA Arsenal:** [Быстрый старт](https://github.com/ssrjkk/qa-arsenal#quick-start)
+- **Corvid CRM:** [Русская документация](https://github.com/ssrjkk/corvid_crm/blob/main/README.ru.md)
+- **Бот каталога:** [Документация](https://github.com/ssrjkk/ssrjkk.github.io/blob/main/bot/README.md)
 
 </details>
 
