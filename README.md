@@ -1,12 +1,14 @@
 # Sergey Sitnikov
 
-**Full-stack product engineer · Telegram bots · Web3 · AI tooling**
+**Independent Product Engineer & Builder**
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Bot catalogue](https://t.me/ssrjkk_bot) · [Projects hub](https://ssrjkk.github.io/) · [Русский](README.ru.md)
 
 ---
 
-I build and operate web services, Telegram bots and internal tools. Python and TypeScript first, with C++, Go and Rust where the problem needs them. The hub collects public sites, demos, bots and source code, with live status where available.
+I build AI tools, full-stack web products and Telegram apps in Python and TypeScript. I take projects from the first prototype through testing and deployment.
+
+[Engineering case studies](https://ssrjkk.github.io/#selected-work) · [Services and pricing (RU)](https://ssrjkk.github.io/#services) · [Discuss a project](https://t.me/ssrjkk)
 
 **24 project sites · 5 Telegram bots · screenshots from real interfaces**
 

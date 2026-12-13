@@ -2,9 +2,11 @@
 
 > **Языки:** [English](README.md) · [Русский](README.ru.md)
 
-Фулстек-инженер: веб-сервисы, Telegram-боты, Mini Apps, Web3 и AI-инструменты.
-Python и TypeScript — основные языки; C++, Go и Rust использую там, где этого
-требует задача.
+**Независимый инженер-разработчик продуктов**
+
+Создаю AI-инструменты, веб-сервисы и приложения для Telegram. Беру на себя проектирование, разработку, тестирование и запуск. Основные языки — Python и TypeScript.
+
+[Посмотреть кейсы](https://ssrjkk.github.io/#selected-work) · [Услуги и стоимость](https://ssrjkk.github.io/#services) · [Обсудить проект](https://t.me/ssrjkk)
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Каталог-бот](https://t.me/ssrjkk_bot) · [Хаб проектов](https://ssrjkk.github.io/)
 
