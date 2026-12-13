@@ -27,17 +27,17 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 - **BotHive** — оркестрация ботов на BullMQ, песочница сценариев и Prometheus. [Сайт](https://ssrjkk.github.io/bothive/) · [Код](https://github.com/ssrjkk/bothive)
 - **Tippy** — USDC-экономика в Telegram: чаевые, донаты, рынки и Base Mini App. [Бот](https://t.me/tippy_on_base_bot) · [Сайт](https://tippy-egi.pages.dev/) · [Код](https://github.com/ssrjkk/tippy-on-base)
 - **Drafter** — AI QA-ассистент в браузере: планы, кейсы, код автоматизации и баг-репорты. 8 провайдеров; сравнение требований без ключа. [Сайт](https://ssrjkk.github.io/drafter/) · [Код](https://github.com/ssrjkk/drafter)
-- **EZOffer** — автоматизация поиска работы на hh.ru. [Сайт](https://ssrjkk.github.io/ezzoffer/) · [Бот](https://t.me/ezzoffer_bot) · [Код](https://github.com/ssrjkk/ezzoffer)
+- **EZOffer** — Витрина EZOffer: подбор вакансий, сопроводительные и уведомления в Telegram. GitHub Pages показывает возможности; обработка откликов требует развёрнутого сервиса и подключения hh.ru. [Сайт](https://ssrjkk.github.io/ezzoffer/) · [Бот](https://t.me/ezzoffer_bot) · [Код](https://github.com/ssrjkk/ezzoffer)
 - **Harvest** — QA-стенд для EVM-тестнетов. [Сайт](https://ssrjkk.github.io/harvest/) · [Бот](https://t.me/harvest_testnet_bot) · [Код](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — сделки, счета, клиенты, задачи и аналитика для фриланса. [Сайт](https://ssrjkk.github.io/corvid_crm/) · [Код](https://github.com/ssrjkk/corvid_crm)
 - **Verso** — редакционный headless CMS с ревизиями и block page builder. [Сайт](https://ssrjkk.github.io/verso/) · [Код](https://github.com/ssrjkk/verso)
-- **B2W Crypto** — Telegram-бот для портфеля, цен и алертов. [Сайт](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Код](https://github.com/ssrjkk/b2w-crypto-tg-bot)
+- **B2W Crypto** — Публичная рыночная витрина B2W. Функции Telegram-портфеля и уведомлений относятся к закрытому пилоту; публичная страница не открывает аккаунты и не исполняет сделки. [Сайт](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Код](https://github.com/ssrjkk/b2w-crypto-tg-bot)
 - **TT Bot** — чат-ops мониторинг из Telegram: HTTP/SSL/TCP-пробы и дерево зависимостей с подавлением симптомных алертов. [Сайт](https://ssrjkk.github.io/tt_bot/) · [Код](https://github.com/ssrjkk/tt_bot)
 - **<3** — дейтинг-агент с UI/web vision и экспериментальными API-адаптерами. [Сайт](https://ssrjkk.github.io/twinby-swipe-bot/) · [Код](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Инженерия и исследования
 
-- **Agent Skills** — 120 двуязычных навыков, 20 roadmaps, руководства, CLI и Python SDK. [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
+- **Agent Skills** — 121 навык на русском и английском, 20 сквозных проектов с 87 этапами и 25 гайдов. Есть учебная библиотека, публичный реестр и Python CLI/SDK. [Учебная библиотека](https://ssrjkk.github.io/agent-skills/academy/library.ru.html) · [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — автоматизация тестирования: unit, integration, API, contract, E2E и security. [Сайт](https://ssrjkk.github.io/qualix/) · [Код](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API/UI/load/DB/Kafka наборы для hh.ru, guap.ru и amoCRM. [Сайт](https://ssrjkk.github.io/qa-arsenal/) · [Код](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android/iOS автоматизация на Appium и pytest. [Сайт](https://ssrjkk.github.io/mobius/) · [Код](https://github.com/ssrjkk/mobius)

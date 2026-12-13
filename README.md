@@ -30,7 +30,7 @@ Python · FastAPI · MCP · Rust / Go
 
 **Noema — neuro-symbolic engineering**
 
-An LLM proposes a solution, Z3 verifies it against formal contracts, and the candidate runs in a sandbox. Incidents become verified pull requests.
+An LLM proposes a solution, Z3 verifies it against formal contracts, and the candidate runs in a sandbox. The incident-to-PR integration is not claimed to be production-ready.
 
 Python · Z3 · FastAPI · gRPC
 
@@ -68,17 +68,17 @@ C++20 · Boost.Beast · gRPC · Python
 - **BotHive** — self-hosted bot orchestration with BullMQ, sandboxed scripts and Prometheus. [Site](https://ssrjkk.github.io/bothive/) · [Source](https://github.com/ssrjkk/bothive)
 - **Tippy** — USDC economy in Telegram: tips, donation pages, prediction markets and a Base Mini App. [Bot](https://t.me/tippy_on_base_bot) · [Site](https://tippy-egi.pages.dev/) · [Source](https://github.com/ssrjkk/tippy-on-base)
 - **Drafter** — browser AI QA assistant: test plans, cases, automation code and bug reports. Eight providers; local requirement comparison needs no key. [Site](https://ssrjkk.github.io/drafter/) · [Source](https://github.com/ssrjkk/drafter)
-- **EZOffer** — hh.ru job-search automation with vacancy matching, cover letters and Telegram alerts. [Site](https://ssrjkk.github.io/ezzoffer/) · [Bot](https://t.me/ezzoffer_bot) · [Source](https://github.com/ssrjkk/ezzoffer)
+- **EZOffer** — EZOffer showcase: vacancy matching, cover letters and Telegram alerts. GitHub Pages explains the features; submitting applications requires a deployed service and an hh.ru connection. [Site](https://ssrjkk.github.io/ezzoffer/) · [Bot](https://t.me/ezzoffer_bot) · [Source](https://github.com/ssrjkk/ezzoffer)
 - **Harvest** — QA stand for EVM testnets: wallet fleet, scenarios, network health and run reports. [Site](https://ssrjkk.github.io/harvest/) · [Bot](https://t.me/harvest_testnet_bot) · [Source](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — deals, invoices, clients, tasks and analytics for freelance work. [Site](https://ssrjkk.github.io/corvid_crm/) · [Source](https://github.com/ssrjkk/corvid_crm)
 - **Verso** — editorial headless CMS with collections, revisions and a block page builder. [Site](https://ssrjkk.github.io/verso/) · [Source](https://github.com/ssrjkk/verso)
-- **B2W Crypto** — Telegram crypto portfolio tracking, price monitoring and alerts. [Site](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Source](https://github.com/ssrjkk/b2w-crypto-tg-bot)
+- **B2W Crypto** — B2W public market showcase. The Telegram portfolio and alerts are part of a private pilot; the public site does not open accounts or execute trades. [Site](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Source](https://github.com/ssrjkk/b2w-crypto-tg-bot)
 - **TT Bot** — chat-ops monitoring from Telegram: HTTP/HTTPS, SSL and TCP probes plus a dependency tree that suppresses symptom alerts, with SLA history and CSV export. [Site](https://ssrjkk.github.io/tt_bot/) · [Source](https://github.com/ssrjkk/tt_bot)
 - **<3** — dating agent with screen vision, browser vision and experimental API clients. [Site](https://ssrjkk.github.io/twinby-swipe-bot/) · [Source](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Engineering and research
 
-- **Agent Skills** — 120 bilingual skills, 20 IT roadmaps, 25 guides, CLI and Python SDK. [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
+- **Agent Skills** — 121 bilingual skills, 20 hands-on project roadmaps with 87 checkpoints and 25 guides. Includes a learning library, public registry, Python CLI and SDK. [Learning library](https://ssrjkk.github.io/agent-skills/academy/library.html) · [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — test automation: unit, integration, API, contract, E2E and security checks. [Site](https://ssrjkk.github.io/qualix/) · [Source](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API, UI, load, DB and Kafka suites for hh.ru, guap.ru and amoCRM. [Site](https://ssrjkk.github.io/qa-arsenal/) · [Source](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android and iOS automation with Appium, pytest and device pooling. [Site](https://ssrjkk.github.io/mobius/) · [Source](https://github.com/ssrjkk/mobius)
