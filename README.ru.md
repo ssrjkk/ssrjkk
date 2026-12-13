@@ -14,7 +14,7 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 
 | Raven | Noema |
 | --- | --- |
-| <img src="assets/shots/raven.jpg" width="420" alt="Raven — self-hosted MCP server"> | <img src="assets/shots/noema.jpg" width="420" alt="Noema — нейросимвольная разработка"> |
+| <img src="assets/shots/raven.jpg" width="420" alt="Raven — self-hosted MCP server"> | <img src="assets/shots/noema.jpg" width="420" alt="Noema: 3D-мозг в режиме просмотра"> |
 | Self-hosted MCP server: 66 инструментов, stdio/HTTP, изоляция workspace и ключ-аутентификация. [Сайт](https://ssrjkk.github.io/raven/) · [Доки](https://ssrjkk.github.io/raven/docs/) · [Код](https://github.com/ssrjkk/raven) | LLM предлагает решение, Z3 проверяет контракт, кандидат выполняется в песочнице. [Сайт](https://ssrjkk.github.io/noema/) · [Код](https://github.com/ssrjkk/noema) |
 
 | Wake | Volley |
