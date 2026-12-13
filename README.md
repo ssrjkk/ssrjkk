@@ -8,7 +8,7 @@
 
 I build and operate web services, Telegram bots and internal tools. Python and TypeScript first, with C++, Go and Rust where the problem needs them. The hub collects public sites, demos, bots and source code, with live status where available.
 
-**23 project sites · 5 Telegram bots · screenshots from real interfaces**
+**24 project sites · 5 Telegram bots · screenshots from real interfaces**
 
 ## Featured projects
 
@@ -72,13 +72,13 @@ C++20 · Boost.Beast · gRPC · Python
 - **Harvest** — QA stand for EVM testnets: wallet fleet, scenarios, network health and run reports. [Site](https://ssrjkk.github.io/harvest/) · [Bot](https://t.me/harvest_testnet_bot) · [Source](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — deals, invoices, clients, tasks and analytics for freelance work. [Site](https://ssrjkk.github.io/corvid_crm/) · [Source](https://github.com/ssrjkk/corvid_crm)
 - **Verso** — editorial headless CMS with collections, revisions and a block page builder. [Site](https://ssrjkk.github.io/verso/) · [Source](https://github.com/ssrjkk/verso)
-- **B2W Crypto** — B2W public market showcase. The Telegram portfolio and alerts are part of a private pilot; the public site does not open accounts or execute trades. [Site](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Source](https://github.com/ssrjkk/b2w-crypto-tg-bot)
+- **B2W Crypto** — Public quotes, charts, a manual portfolio and local price alerts. Telegram notifications are limited to the private pilot. [Site](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Source](https://github.com/ssrjkk/b2w-crypto-tg-bot)
 - **TT Bot** — chat-ops monitoring from Telegram: HTTP/HTTPS, SSL and TCP probes plus a dependency tree that suppresses symptom alerts, with SLA history and CSV export. [Site](https://ssrjkk.github.io/tt_bot/) · [Source](https://github.com/ssrjkk/tt_bot)
 - **<3** — dating agent with screen vision, browser vision and experimental API clients. [Site](https://ssrjkk.github.io/twinby-swipe-bot/) · [Source](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Engineering and research
 
-- **Agent Skills** — 121 bilingual skills, 20 hands-on project roadmaps with 87 checkpoints and 25 guides. Includes a learning library, public registry, Python CLI and SDK. [Learning library](https://ssrjkk.github.io/agent-skills/academy/library.html) · [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
+- **Agent Skills** — 121 bilingual skills, 20 hands-on project roadmaps with 87 checkpoints and 24 guides. Includes a learning library, public registry, Python CLI and SDK. [Learning library](https://ssrjkk.github.io/agent-skills/academy/library.html) · [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — test automation: unit, integration, API, contract, E2E and security checks. [Site](https://ssrjkk.github.io/qualix/) · [Source](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API, UI, load, DB and Kafka suites for hh.ru, guap.ru and amoCRM. [Site](https://ssrjkk.github.io/qa-arsenal/) · [Source](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android and iOS automation with Appium, pytest and device pooling. [Site](https://ssrjkk.github.io/mobius/) · [Source](https://github.com/ssrjkk/mobius)
@@ -89,6 +89,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 - **Fruktovy** — fruit shop storefront: 25 items, search, cart, 3D crate builder and Telegram ordering. [Site](https://ssrjkk.github.io/fruktovy/) · [Source](https://github.com/ssrjkk/fruktovy)
 - **Our Jamon** — delicatessen storefront; demo mode until prices and live payments are confirmed. [Site](https://ssrjkk.github.io/our-jamon/) · [Source](https://github.com/ssrjkk/our-jamon)
+- **Watix** — watch store demo with search, product pages and a cart. Sample prices; ordering and payments are disabled. [Demo](https://ssrjkk.github.io/watix-demo/)
 - **Dikman’s Deli** — Website for Dikman’s Deli at Sytny Market: menu, pre-orders, office lunches and HoReCa information. [Site](https://dikmansdeli.ru/) · [Menu](https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf) · [Source](https://github.com/ssrjkk/dn-s-Deli)
 
 <details>
@@ -107,7 +108,7 @@ C++20 · Boost.Beast · gRPC · Python
 - **Agent Skills:** [Architecture](https://github.com/ssrjkk/agent-skills/blob/main/docs/ARCHITECTURE.md)
 - **Qualix:** [ADR](https://github.com/ssrjkk/qualix/blob/main/docs/adr/README.md) · [Changelog](https://github.com/ssrjkk/qualix/blob/main/CHANGELOG.md)
 - **Mobius:** [Usage](https://github.com/ssrjkk/mobius/blob/main/docs/USAGE.md) · [Changelog](https://github.com/ssrjkk/mobius/blob/main/CHANGELOG.md)
-- **B2W Crypto:** [API](https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/api_reference.md) · [Deploy](https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/deployment.md)
+- **B2W Crypto:** [Architecture](https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/architecture.md) · [Pilot deployment](https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/pilot-deployment.md)
 - **TT Bot:** [Architecture](https://github.com/ssrjkk/tt_bot/blob/main/ARCHITECTURE.md)
 - **<3:** [Integration guide](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/AGENT_INTEGRATION_GUIDE.md) · [Security](https://github.com/ssrjkk/twinby-swipe-bot/blob/main/SECURITY.md)
 - **Verso:** [Decisions](https://github.com/ssrjkk/verso/blob/main/docs/DECISIONS.md) · [Deploy](https://github.com/ssrjkk/verso/blob/main/docs/DEPLOYMENT.md)

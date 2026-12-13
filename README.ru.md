@@ -8,7 +8,7 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Каталог-бот](https://t.me/ssrjkk_bot) · [Хаб проектов](https://ssrjkk.github.io/)
 
-23 сайта проектов, 5 Telegram-ботов. Скриншоты сняты с реальных интерфейсов.
+24 сайта проектов, 5 Telegram-ботов. Скриншоты сняты с реальных интерфейсов.
 
 ## Главные проекты
 
@@ -31,13 +31,13 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 - **Harvest** — QA-стенд для EVM-тестнетов. [Сайт](https://ssrjkk.github.io/harvest/) · [Бот](https://t.me/harvest_testnet_bot) · [Код](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — сделки, счета, клиенты, задачи и аналитика для фриланса. [Сайт](https://ssrjkk.github.io/corvid_crm/) · [Код](https://github.com/ssrjkk/corvid_crm)
 - **Verso** — редакционный headless CMS с ревизиями и block page builder. [Сайт](https://ssrjkk.github.io/verso/) · [Код](https://github.com/ssrjkk/verso)
-- **B2W Crypto** — Публичная рыночная витрина B2W. Функции Telegram-портфеля и уведомлений относятся к закрытому пилоту; публичная страница не открывает аккаунты и не исполняет сделки. [Сайт](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Код](https://github.com/ssrjkk/b2w-crypto-tg-bot)
+- **B2W Crypto** — Публичные котировки, графики, ручной портфель и локальные алерты. Telegram-уведомления предусмотрены в закрытом пилоте. [Сайт](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Код](https://github.com/ssrjkk/b2w-crypto-tg-bot)
 - **TT Bot** — чат-ops мониторинг из Telegram: HTTP/SSL/TCP-пробы и дерево зависимостей с подавлением симптомных алертов. [Сайт](https://ssrjkk.github.io/tt_bot/) · [Код](https://github.com/ssrjkk/tt_bot)
 - **<3** — дейтинг-агент с UI/web vision и экспериментальными API-адаптерами. [Сайт](https://ssrjkk.github.io/twinby-swipe-bot/) · [Код](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Инженерия и исследования
 
-- **Agent Skills** — 121 навык на русском и английском, 20 сквозных проектов с 87 этапами и 25 гайдов. Есть учебная библиотека, публичный реестр и Python CLI/SDK. [Учебная библиотека](https://ssrjkk.github.io/agent-skills/academy/library.ru.html) · [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
+- **Agent Skills** — 121 навык на русском и английском, 20 сквозных проектов с 87 этапами и 24 гайда. Есть учебная библиотека, публичный реестр и Python CLI/SDK. [Учебная библиотека](https://ssrjkk.github.io/agent-skills/academy/library.ru.html) · [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — автоматизация тестирования: unit, integration, API, contract, E2E и security. [Сайт](https://ssrjkk.github.io/qualix/) · [Код](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API/UI/load/DB/Kafka наборы для hh.ru, guap.ru и amoCRM. [Сайт](https://ssrjkk.github.io/qa-arsenal/) · [Код](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android/iOS автоматизация на Appium и pytest. [Сайт](https://ssrjkk.github.io/mobius/) · [Код](https://github.com/ssrjkk/mobius)
@@ -48,6 +48,7 @@ Python и TypeScript — основные языки; C++, Go и Rust испол
 
 - **Фруктовая лавка** — витрина фруктов и овощей в Санкт-Петербурге: 25 позиций, поиск, корзина и заказ в Telegram. [Сайт](https://ssrjkk.github.io/fruktovy/) · [Код](https://github.com/ssrjkk/fruktovy)
 - **Наш Хамон** — витрина деликатесов; демо-режим до подтверждения цен и оплаты. [Сайт](https://ssrjkk.github.io/our-jamon/) · [Код](https://github.com/ssrjkk/our-jamon)
+- **Watix** — демо магазина часов: каталог, поиск и корзина. Цены тестовые, заказ и оплата отключены. [Демо](https://ssrjkk.github.io/watix-demo/)
 
 - **Дикман’s Deli** — сайт кухни на Сытном рынке: меню, предзаказ, офисные обеды и условия для HoReCa. [Сайт](https://dikmansdeli.ru/) · [Меню](https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf) · [Код](https://github.com/ssrjkk/dn-s-Deli)
 
