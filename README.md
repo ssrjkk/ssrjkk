@@ -26,7 +26,7 @@ Python · FastAPI · MCP · Rust / Go
 [Site](https://ssrjkk.github.io/raven/) · [Docs](https://ssrjkk.github.io/raven/docs/) · [Source](https://github.com/ssrjkk/raven)
 </td>
 <td width="50%" valign="top">
-<a href="https://ssrjkk.github.io/noema/"><img src="assets/shots/noema.jpg" alt="Noema 3D connectome in the live viewer"></a>
+<a href="https://ssrjkk.github.io/noema/"><img src="assets/shots/noema.jpg" alt="Noema landing page with the 3D connectome and sandbox panel"></a>
 
 **Noema — neuro-symbolic engineering**
 
