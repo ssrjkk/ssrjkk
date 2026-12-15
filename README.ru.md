@@ -49,7 +49,6 @@
 ## Коммерция
 
 - **Фруктовая лавка** — витрина фруктов и овощей в Санкт-Петербурге: 25 позиций, поиск, корзина и заказ в Telegram. [Сайт](https://ssrjkk.github.io/fruktovy/) · [Код](https://github.com/ssrjkk/fruktovy)
-- **Наш Хамон** — витрина деликатесов; демо-режим до подтверждения цен и оплаты. [Сайт](https://ssrjkk.github.io/our-jamon/) · [Код](https://github.com/ssrjkk/our-jamon)
 - **Watix** — демо магазина часов: каталог, поиск и корзина. Цены тестовые, заказ и оплата отключены. [Демо](https://ssrjkk.github.io/watix-demo/)
 
 - **Дикман’s Deli** — сайт кухни на Сытном рынке: меню, предзаказ, офисные обеды и условия для HoReCa. [Сайт](https://dikmansdeli.ru/) · [Меню](https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf) · [Код](https://github.com/ssrjkk/dn-s-Deli)

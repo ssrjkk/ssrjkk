@@ -90,7 +90,6 @@ C++20 · Boost.Beast · gRPC · Python
 ## Commerce
 
 - **Fruktovy** — fruit shop storefront: 25 items, search, cart, 3D crate builder and Telegram ordering. [Site](https://ssrjkk.github.io/fruktovy/) · [Source](https://github.com/ssrjkk/fruktovy)
-- **Our Jamon** — delicatessen storefront; demo mode until prices and live payments are confirmed. [Site](https://ssrjkk.github.io/our-jamon/) · [Source](https://github.com/ssrjkk/our-jamon)
 - **Watix** — watch store demo with search, product pages and a cart. Sample prices; ordering and payments are disabled. [Demo](https://ssrjkk.github.io/watix-demo/)
 - **Dikman’s Deli** — Website for Dikman’s Deli at Sytny Market: menu, pre-orders, office lunches and HoReCa information. [Site](https://dikmansdeli.ru/) · [Menu](https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf) · [Source](https://github.com/ssrjkk/dn-s-Deli)
 
@@ -99,7 +98,6 @@ C++20 · Boost.Beast · gRPC · Python
 
 - **BotHive:** [API](https://github.com/ssrjkk/bothive/blob/main/docs/api.md) · [ADR](https://github.com/ssrjkk/bothive/blob/main/docs/adr/README.md) · [Deploy](https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md)
 - **Fruktovy:** [Deploy](https://github.com/ssrjkk/fruktovy/blob/main/AGENT_DEPLOY.md)
-- **Our Jamon:** [Releases](https://github.com/ssrjkk/our-jamon/blob/main/RELEASE.md) · [Shop guide](https://github.com/ssrjkk/our-jamon/blob/main/shop/README.md)
 - **Raven:** [Security](https://ssrjkk.github.io/raven/security.html) · [Changelog](https://github.com/ssrjkk/raven/blob/main/CHANGELOG.md)
 - **Wake:** [Whitepaper](https://github.com/ssrjkk/wake/blob/main/WHITEPAPER.md) · [Changelog](https://github.com/ssrjkk/wake/blob/main/CHANGELOG.md) · [Deploy](https://github.com/ssrjkk/wake/blob/main/docs/RAILWAY_DEPLOY.md)
 - **Tippy:** [Whitepaper](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/WHITEPAPER.md) · [User guide](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/USER_GUIDE.md) · [Security](https://github.com/ssrjkk/tippy-on-base/blob/main/SECURITY.md)
