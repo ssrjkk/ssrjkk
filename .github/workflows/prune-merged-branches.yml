@@ -35,3 +35,5 @@ jobs:
             fi
           done < "$RUNNER_TEMP/branch-snapshot"
           git ls-remote --heads origin
+
+# Final consolidation: older profile copy and screenshots are superseded by verified current previews.
