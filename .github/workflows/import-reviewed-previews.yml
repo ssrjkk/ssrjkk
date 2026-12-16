@@ -1,0 +1,38 @@
+name: Import reviewed portfolio previews
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-reviewed-previews.yml', 'scripts/import-reviewed-previews.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: reviewed-preview-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'ssrjkk/ssrjkk'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==12.2.0
+      - name: Download exact reviewed public artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api /repos/ssrjkk/ssrjkk.github.io/actions/artifacts/17058249444/zip > reviewed-portfolio.zip
+          echo '9750e5dfdd801890d2c89dd099cd527680c5c5967afa9ab295351152b10b293c  reviewed-portfolio.zip' | sha256sum -c -
+      - run: python scripts/import-reviewed-previews.py
+      - name: Save reviewed previews
+        run: |
+          git add assets/shots/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh verified desktop and mobile portfolio previews'
+          git push origin HEAD:main
