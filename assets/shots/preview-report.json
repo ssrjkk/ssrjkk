@@ -1,0 +1,1171 @@
+{
+  "capturedAt": "2026-12-16T22:54:59.939Z",
+  "catalogueCommit": "f358eef0488c42ec0233f1df96903ba6afdcec56",
+  "projects": [
+    {
+      "name": "bothive",
+      "site": "https://ssrjkk.github.io/bothive/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/bothive/",
+          "title": "BotHive BH-8000 — Multi-Bot Orchestration Hardware Rack Console (ssrjkk/bothive)",
+          "file": "desktop/bothive.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/bothive/",
+          "title": "BotHive BH-8000 — Multi-Bot Orchestration Hardware Rack Console (ssrjkk/bothive)",
+          "file": "mobile/bothive.jpg"
+        }
+      ]
+    },
+    {
+      "name": "fruktovy",
+      "site": "https://ssrjkk.github.io/fruktovy/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/fruktovy/",
+          "title": "Фруктовая лавка — Свежие фрукты, овощи, орехи и специи | Санкт-Петербург",
+          "file": "desktop/fruktovy.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/fruktovy/",
+          "title": "Фруктовая лавка — Свежие фрукты, овощи, орехи и специи | Санкт-Петербург",
+          "file": "mobile/fruktovy.jpg"
+        }
+      ]
+    },
+    {
+      "name": "watix-demo",
+      "site": "https://ssrjkk.github.io/watix-demo/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/watix-demo/",
+          "title": "Демо WATIX · Каталог моделей — WATIX",
+          "file": "desktop/watix-demo.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/watix-demo/",
+          "title": "Демо WATIX · Каталог моделей — WATIX",
+          "file": "mobile/watix-demo.jpg"
+        }
+      ]
+    },
+    {
+      "name": "dn-s-Deli",
+      "site": "https://dikmansdeli.ru/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://dikmansdeli.ru/",
+          "title": "Томлёные и жареные цыплята Дикман’s Deli — Сытный рынок",
+          "file": "desktop/dn-s-Deli.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://dikmansdeli.ru/",
+          "title": "Томлёные и жареные цыплята Дикман’s Deli — Сытный рынок",
+          "file": "mobile/dn-s-Deli.jpg"
+        }
+      ]
+    },
+    {
+      "name": "raven",
+      "site": "https://ssrjkk.github.io/raven/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/raven/",
+          "title": "Raven — self-hosted MCP server with 66 tools",
+          "file": "desktop/raven.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/raven/",
+          "title": "Raven — self-hosted MCP server with 66 tools",
+          "file": "mobile/raven.jpg"
+        }
+      ]
+    },
+    {
+      "name": "wake",
+      "site": "https://wake-7k6.pages.dev",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://wake-7k6.pages.dev/",
+          "title": "Wake — терминал Lighter: перпы, копи-трейдинг, Predict",
+          "file": "desktop/wake.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://wake-7k6.pages.dev/",
+          "title": "Wake — терминал Lighter: перпы, копи-трейдинг, Predict",
+          "file": "mobile/wake.jpg"
+        }
+      ]
+    },
+    {
+      "name": "tippy-on-base",
+      "site": "https://tippy-egi.pages.dev/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://tippy-egi.pages.dev/",
+          "title": "Tippy — чаевые и рынки в USDC на Base",
+          "file": "desktop/tippy-on-base.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://tippy-egi.pages.dev/",
+          "title": "Tippy — чаевые и рынки в USDC на Base",
+          "file": "mobile/tippy-on-base.jpg"
+        }
+      ]
+    },
+    {
+      "name": "drafter",
+      "site": "https://ssrjkk.github.io/drafter/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/drafter/",
+          "title": "Drafter — AI-Powered QA Assistant by ssrjkk",
+          "file": "desktop/drafter.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/drafter/",
+          "title": "Drafter — AI-Powered QA Assistant by ssrjkk",
+          "file": "mobile/drafter.jpg"
+        }
+      ]
+    },
+    {
+      "name": "harvest",
+      "site": "https://ssrjkk.github.io/harvest/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/harvest/",
+          "title": "Harvest — автоматизация",
+          "file": "desktop/harvest.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/harvest/",
+          "title": "Harvest — автоматизация",
+          "file": "mobile/harvest.jpg"
+        }
+      ]
+    },
+    {
+      "name": "shroud",
+      "site": "https://ssrjkk.github.io/shroud/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/shroud/",
+          "title": "Shroud — программируемое ML поверх шифрованных данных (референсная реализация)",
+          "file": "desktop/shroud.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/shroud/",
+          "title": "Shroud — программируемое ML поверх шифрованных данных (референсная реализация)",
+          "file": "mobile/shroud.jpg"
+        }
+      ]
+    },
+    {
+      "name": "agent-skills",
+      "site": "https://ssrjkk.github.io/agent-skills/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/agent-skills/",
+          "title": "Agent Skills Library — 121 curated bilingual skills",
+          "file": "desktop/agent-skills.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/agent-skills/",
+          "title": "Agent Skills Library — 121 curated bilingual skills",
+          "file": "mobile/agent-skills.jpg"
+        }
+      ]
+    },
+    {
+      "name": "qualix",
+      "site": "https://ssrjkk.github.io/qualix/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/qualix/",
+          "title": "Qualix — платформа автоматизации качества: 510 тестов на шести слоях",
+          "file": "desktop/qualix.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/qualix/",
+          "title": "Qualix — платформа автоматизации качества: 510 тестов на шести слоях",
+          "file": "mobile/qualix.jpg"
+        }
+      ]
+    },
+    {
+      "name": "qa-arsenal",
+      "site": "https://ssrjkk.github.io/qa-arsenal/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/qa-arsenal/",
+          "title": "QA Arsenal — пять целевых систем, один стандарт качества",
+          "file": "desktop/qa-arsenal.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/qa-arsenal/",
+          "title": "QA Arsenal — пять целевых систем, один стандарт качества",
+          "file": "mobile/qa-arsenal.jpg"
+        }
+      ]
+    },
+    {
+      "name": "mobius",
+      "site": "https://ssrjkk.github.io/mobius/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/mobius/",
+          "title": "Mobius — 951 тестов. Один сценарий для Android и iOS.",
+          "file": "desktop/mobius.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/mobius/",
+          "title": "Mobius — 951 тестов. Один сценарий для Android и iOS.",
+          "file": "mobile/mobius.jpg"
+        }
+      ]
+    },
+    {
+      "name": "noema",
+      "site": "https://ssrjkk.github.io/noema/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/noema/",
+          "title": "Noema — нейросимвольный движок для разработки ПО",
+          "file": "desktop/noema.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/noema/",
+          "title": "Noema — нейросимвольный движок для разработки ПО",
+          "file": "mobile/noema.jpg"
+        }
+      ]
+    },
+    {
+      "name": "volley",
+      "site": "https://ssrjkk.github.io/volley/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/volley/",
+          "title": "volley — не гадайте, где предел — SSRJKK",
+          "file": "desktop/volley.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/volley/",
+          "title": "volley — не гадайте, где предел — SSRJKK",
+          "file": "mobile/volley.jpg"
+        }
+      ]
+    },
+    {
+      "name": "b2w-crypto-tg-bot",
+      "site": "https://ssrjkk.github.io/b2w-crypto-tg-bot/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/b2w-crypto-tg-bot/",
+          "title": "B2W Crypto — цены криптовалют, портфель и алерты",
+          "file": "desktop/b2w-crypto-tg-bot.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/b2w-crypto-tg-bot/",
+          "title": "B2W Crypto — цены криптовалют, портфель и алерты",
+          "file": "mobile/b2w-crypto-tg-bot.jpg"
+        }
+      ]
+    },
+    {
+      "name": "tt_bot",
+      "site": "https://ssrjkk.github.io/tt_bot/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/tt_bot/",
+          "title": "tt_bot — Инженерный Telegram-монитор сервисов v2.5 — SSRJKK",
+          "file": "desktop/tt_bot.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/tt_bot/",
+          "title": "tt_bot — Инженерный Telegram-монитор сервисов v2.5 — SSRJKK",
+          "file": "mobile/tt_bot.jpg"
+        }
+      ]
+    },
+    {
+      "name": "twinby-swipe-bot",
+      "site": "https://ssrjkk.github.io/twinby-swipe-bot/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/twinby-swipe-bot/",
+          "title": "<3 — AI Matchmaking Agent",
+          "file": "desktop/twinby-swipe-bot.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/twinby-swipe-bot/",
+          "title": "<3 — AI Matchmaking Agent",
+          "file": "mobile/twinby-swipe-bot.jpg"
+        }
+      ]
+    },
+    {
+      "name": "corvid_crm",
+      "site": "https://ssrjkk.github.io/corvid_crm/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/corvid_crm/",
+          "title": "Corvid CRM — своя воронка, свои поля, свои счета",
+          "file": "desktop/corvid_crm.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/corvid_crm/",
+          "title": "Corvid CRM — своя воронка, свои поля, свои счета",
+          "file": "mobile/corvid_crm.jpg"
+        }
+      ]
+    },
+    {
+      "name": "verso",
+      "site": "https://ssrjkk.github.io/verso/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/verso/",
+          "title": "Verso — контент с редактурой, а не CRUD — SSRJKK",
+          "file": "desktop/verso.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/verso/",
+          "title": "Verso — контент с редактурой, а не CRUD — SSRJKK",
+          "file": "mobile/verso.jpg"
+        }
+      ]
+    },
+    {
+      "name": "ssrjkk.github.io",
+      "site": "https://ssrjkk.github.io/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/",
+          "title": "SSRJKK — Сергей Ситников, инженерное портфолио",
+          "file": "desktop/ssrjkk.github.io.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/",
+          "title": "SSRJKK — Сергей Ситников, инженерное портфолио",
+          "file": "mobile/ssrjkk.github.io.jpg"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "url": "https://github.com/ssrjkk/bothive",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/bothive"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/bothive.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/bothive.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/bothive/blob/main/docs/api.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/bothive/blob/main/docs/api.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/bothive/blob/main/docs/adr/README.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/bothive/blob/main/docs/adr/README.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/fruktovy",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/fruktovy"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/fruktovy.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/fruktovy.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/fruktovy/blob/main/README.ru.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/fruktovy/blob/main/README.ru.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/fruktovy/blob/main/AGENT_DEPLOY.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/fruktovy/blob/main/AGENT_DEPLOY.md"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/0d9f854a6d9f89fdde181bd7f63052394cde48e7/assets/shots/watix-demo.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/0d9f854a6d9f89fdde181bd7f63052394cde48e7/assets/shots/watix-demo.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/dn-s-Deli",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/dn-s-Deli"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/dn-s-Deli.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/dn-s-Deli.jpg"
+    },
+    {
+      "url": "https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf"
+    },
+    {
+      "url": "https://dikmansdeli.ru/dikmans-deli-horeca.pdf",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://dikmansdeli.ru/dikmans-deli-horeca.pdf"
+    },
+    {
+      "url": "https://github.com/ssrjkk/raven",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/raven"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/raven.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/raven.jpg"
+    },
+    {
+      "url": "https://ssrjkk.github.io/raven/docs/",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/raven/docs/"
+    },
+    {
+      "url": "https://ssrjkk.github.io/raven/security.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/raven/security.html"
+    },
+    {
+      "url": "https://github.com/ssrjkk/raven/blob/main/CHANGELOG.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/raven/blob/main/CHANGELOG.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/wake",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/wake"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/wake.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/wake.jpg"
+    },
+    {
+      "url": "https://t.me/waketrade_bot",
+      "kind": "telegram-link",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://t.me/waketrade_bot"
+    },
+    {
+      "url": "https://github.com/ssrjkk/wake/blob/main/WHITEPAPER.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/wake/blob/main/WHITEPAPER.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/wake/blob/main/CHANGELOG.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/wake/blob/main/CHANGELOG.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/wake/blob/main/docs/RAILWAY_DEPLOY.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/wake/blob/main/docs/RAILWAY_DEPLOY.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/tippy-on-base",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/tippy-on-base"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tippy-on-base.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tippy-on-base.jpg"
+    },
+    {
+      "url": "https://t.me/tippy_on_base_bot",
+      "kind": "telegram-link",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://t.me/tippy_on_base_bot"
+    },
+    {
+      "url": "https://ssrjkk.github.io/tippy/",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/tippy/"
+    },
+    {
+      "url": "https://github.com/ssrjkk/tippy-on-base/blob/main/docs/WHITEPAPER.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/tippy-on-base/blob/main/docs/WHITEPAPER.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/tippy-on-base/blob/main/docs/USER_GUIDE.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/tippy-on-base/blob/main/docs/USER_GUIDE.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/tippy-on-base/blob/main/SECURITY.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/tippy-on-base/blob/main/SECURITY.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/drafter",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/drafter"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/drafter.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/drafter.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/drafter/blob/main/CHANGELOG.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/drafter/blob/main/CHANGELOG.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/drafter/blob/main/SECURITY.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/drafter/blob/main/SECURITY.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/drafter#working-copies-and-project-backups",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/drafter#working-copies-and-project-backups"
+    },
+    {
+      "url": "https://github.com/ssrjkk/harvest",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/harvest"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/harvest.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/harvest.jpg"
+    },
+    {
+      "url": "https://t.me/harvest_testnet_bot",
+      "kind": "telegram-link",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://t.me/harvest_testnet_bot"
+    },
+    {
+      "url": "https://ssrjkk.github.io/harvest/docs.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/harvest/docs.html"
+    },
+    {
+      "url": "https://ssrjkk.github.io/harvest/demo.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/harvest/demo.html"
+    },
+    {
+      "url": "https://github.com/ssrjkk/harvest/blob/main/CHANGELOG.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/harvest/blob/main/CHANGELOG.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/shroud",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/shroud"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/shroud.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/shroud.jpg"
+    },
+    {
+      "url": "https://ssrjkk.github.io/shroud/protocol.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/shroud/protocol.html"
+    },
+    {
+      "url": "https://ssrjkk.github.io/shroud/security.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/shroud/security.html"
+    },
+    {
+      "url": "https://github.com/ssrjkk/shroud/blob/main/USER_GUIDE.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/shroud/blob/main/USER_GUIDE.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/shroud/blob/main/docs/05-honest-limitations.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/shroud/blob/main/docs/05-honest-limitations.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/agent-skills",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/agent-skills"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/agent-skills.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/agent-skills.jpg"
+    },
+    {
+      "url": "https://ssrjkk.github.io/agent-skills/academy/library.ru.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/agent-skills/academy/library.ru.html"
+    },
+    {
+      "url": "https://ssrjkk.github.io/agent-skills/skills_catalog.json",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/agent-skills/skills_catalog.json"
+    },
+    {
+      "url": "https://ssrjkk.github.io/agent-skills/roadmaps.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/agent-skills/roadmaps.html"
+    },
+    {
+      "url": "https://ssrjkk.github.io/agent-skills/guides.html",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/agent-skills/guides.html"
+    },
+    {
+      "url": "https://github.com/ssrjkk/agent-skills/blob/main/docs/ARCHITECTURE.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/agent-skills/blob/main/docs/ARCHITECTURE.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/qualix",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/qualix"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qualix.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qualix.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/qualix/blob/main/docs/adr/README.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/qualix/blob/main/docs/adr/README.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/qualix/blob/main/CHANGELOG.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/qualix/blob/main/CHANGELOG.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/qa-arsenal",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/qa-arsenal"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qa-arsenal.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qa-arsenal.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/qa-arsenal#quick-start",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/qa-arsenal#quick-start"
+    },
+    {
+      "url": "https://github.com/ssrjkk/mobius",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/mobius"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/mobius.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/mobius.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/mobius/blob/main/docs/USAGE.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/mobius/blob/main/docs/USAGE.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/mobius/blob/main/CHANGELOG.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/mobius/blob/main/CHANGELOG.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/noema",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/noema"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/noema.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/noema.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/noema/blob/main/docs/usage-guide.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/noema/blob/main/docs/usage-guide.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/noema/blob/main/docs/WHITEPAPER.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/noema/blob/main/docs/WHITEPAPER.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/volley",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/volley"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/volley.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/volley.jpg"
+    },
+    {
+      "url": "https://ssrjkk.github.io/volley/showcase/",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/volley/showcase/"
+    },
+    {
+      "url": "https://github.com/ssrjkk/volley/blob/main/docs/architecture.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/volley/blob/main/docs/architecture.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/b2w-crypto-tg-bot",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/b2w-crypto-tg-bot"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/b2w-crypto-tg-bot.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/b2w-crypto-tg-bot.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/architecture.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/architecture.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/pilot-deployment.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/pilot-deployment.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/tt_bot",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/tt_bot"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tt_bot.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tt_bot.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/tt_bot/blob/main/ARCHITECTURE.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/tt_bot/blob/main/ARCHITECTURE.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/twinby-swipe-bot",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/twinby-swipe-bot"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/twinby-swipe-bot.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/twinby-swipe-bot.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/twinby-swipe-bot/blob/main/AGENT_INTEGRATION_GUIDE.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/twinby-swipe-bot/blob/main/AGENT_INTEGRATION_GUIDE.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/twinby-swipe-bot/blob/main/SECURITY.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/twinby-swipe-bot/blob/main/SECURITY.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/corvid_crm",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/corvid_crm"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/8968a646e915e23b521620f4d1d1a89da8da7c6c/assets/shots/corvid_crm.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/8968a646e915e23b521620f4d1d1a89da8da7c6c/assets/shots/corvid_crm.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/corvid_crm/blob/main/README.ru.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/corvid_crm/blob/main/README.ru.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/verso",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/verso"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/verso.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/verso.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/verso/blob/main/docs/DECISIONS.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/verso/blob/main/docs/DECISIONS.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/verso/blob/main/docs/DEPLOYMENT.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/verso/blob/main/docs/DEPLOYMENT.md"
+    },
+    {
+      "url": "https://github.com/ssrjkk/ssrjkk.github.io",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/ssrjkk.github.io"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/ssrjkk.github.io.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/ssrjkk.github.io.jpg"
+    },
+    {
+      "url": "https://t.me/ssrjkk_bot",
+      "kind": "telegram-link",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://t.me/ssrjkk_bot"
+    },
+    {
+      "url": "https://github.com/ssrjkk/ssrjkk.github.io/blob/main/bot/README.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/ssrjkk.github.io/blob/main/bot/README.md"
+    }
+  ]
+}
