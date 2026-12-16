@@ -1,0 +1,37 @@
+name: Prune already merged branches
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/prune-merged-branches.yml']
+permissions:
+  contents: write
+concurrency:
+  group: prune-merged-branches
+  cancel-in-progress: false
+jobs:
+  prune:
+    if: github.repository == 'ssrjkk/ssrjkk' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Prune only branches already represented in main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin '+refs/heads/*:refs/remotes/origin/*' --prune
+          git for-each-ref --format='%(objectname) %(refname)' refs/remotes/origin/ > "$RUNNER_TEMP/branch-snapshot"
+          while read -r sha remote; do
+            name="${remote#refs/remotes/origin/}"
+            case "$name" in main|HEAD) continue ;; esac
+            if git merge-base --is-ancestor "$sha" refs/remotes/origin/main; then
+              git push --force-with-lease="refs/heads/$name:$sha" origin ":refs/heads/$name"
+              echo "Removed already merged branch: $name"
+            else
+              echo "Retained unique history for review: $name"
+            fi
+          done < "$RUNNER_TEMP/branch-snapshot"
+          git ls-remote --heads origin
