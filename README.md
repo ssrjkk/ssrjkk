@@ -81,7 +81,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 - **Agent Skills** — 121 bilingual skills, 20 hands-on project roadmaps with 87 checkpoints and 24 guides. Includes a learning library, public registry, Python CLI and SDK. [Learning library](https://ssrjkk.github.io/agent-skills/academy/library.html) · [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — test automation: unit, integration, API, contract, E2E and security checks. [Site](https://ssrjkk.github.io/qualix/) · [Source](https://github.com/ssrjkk/qualix)
-- **QA Arsenal** — API, UI, load, DB and Kafka suites for hh.ru, guap.ru and amoCRM. [Site](https://ssrjkk.github.io/qa-arsenal/) · [Source](https://github.com/ssrjkk/qa-arsenal)
+- **QA Arsenal** — API, UI, load, DB and Kafka suites; external integrations run separately. [Site](https://ssrjkk.github.io/qa-arsenal/) · [Source](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android and iOS automation with Appium, pytest and device pooling. [Site](https://ssrjkk.github.io/mobius/) · [Source](https://github.com/ssrjkk/mobius)
 - **Shroud** — research prototype for ML training over encrypted data with fhEVM and STARK proofs; not audited. [Site](https://ssrjkk.github.io/shroud/) · [Source](https://github.com/ssrjkk/shroud)
 - **Projects hub** — all live interfaces, screenshots, bots and contacts in one place. [Hub](https://ssrjkk.github.io/) · [Catalogue bot](https://t.me/ssrjkk_bot) · [Source](https://github.com/ssrjkk/ssrjkk.github.io)

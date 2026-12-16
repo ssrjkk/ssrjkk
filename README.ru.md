@@ -40,7 +40,7 @@
 
 - **Agent Skills** — 121 навык на русском и английском, 20 сквозных проектов с 87 этапами и 24 гайда. Есть учебная библиотека, публичный реестр и Python CLI/SDK. [Учебная библиотека](https://ssrjkk.github.io/agent-skills/academy/library.ru.html) · [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — автоматизация тестирования: unit, integration, API, contract, E2E и security. [Сайт](https://ssrjkk.github.io/qualix/) · [Код](https://github.com/ssrjkk/qualix)
-- **QA Arsenal** — API/UI/load/DB/Kafka наборы для hh.ru, guap.ru и amoCRM. [Сайт](https://ssrjkk.github.io/qa-arsenal/) · [Код](https://github.com/ssrjkk/qa-arsenal)
+- **QA Arsenal** — API/UI/load/DB/Kafka наборы, внешние интеграции отдельно. [Сайт](https://ssrjkk.github.io/qa-arsenal/) · [Код](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android/iOS автоматизация на Appium и pytest. [Сайт](https://ssrjkk.github.io/mobius/) · [Код](https://github.com/ssrjkk/mobius)
 - **Shroud** — исследовательский прототип ML над зашифрованными данными; не аудирован. [Сайт](https://ssrjkk.github.io/shroud/) · [Код](https://github.com/ssrjkk/shroud)
 - **Хаб проектов** — все сайты, скриншоты, боты и контакты. [Хаб](https://ssrjkk.github.io/) · [Код](https://github.com/ssrjkk/ssrjkk.github.io)
