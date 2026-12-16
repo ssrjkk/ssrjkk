@@ -10,7 +10,7 @@
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Каталог-бот](https://t.me/ssrjkk_bot) · [Хаб проектов](https://ssrjkk.github.io/)
 
-23 сайта проектов, 4 Telegram-бота. Скриншоты сняты с реальных интерфейсов.
+22 сайта в каталоге, 4 Telegram-бота. Скриншоты интерфейсов — сохранённые превью.
 
 ## Главные проекты
 

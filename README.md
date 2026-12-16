@@ -10,7 +10,7 @@ I build AI tools, full-stack web products and Telegram apps in Python and TypeSc
 
 [Engineering case studies](https://ssrjkk.github.io/#selected-work) · [Services and pricing (RU)](https://ssrjkk.github.io/#services) · [Discuss a project](https://t.me/ssrjkk)
 
-**23 project sites · 4 Telegram bots · screenshots from real interfaces**
+**22 catalogue sites · 4 Telegram bots · interface previews**
 
 ## Featured projects
 
