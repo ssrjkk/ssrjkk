@@ -10,7 +10,7 @@ I build AI tools, full-stack web products and Telegram apps in Python and TypeSc
 
 [Engineering case studies](https://ssrjkk.github.io/#selected-work) · [Services and pricing (RU)](https://ssrjkk.github.io/#services) · [Discuss a project](https://t.me/ssrjkk)
 
-**24 project sites · 5 Telegram bots · screenshots from real interfaces**
+**23 project sites · 4 Telegram bots · screenshots from real interfaces**
 
 ## Featured projects
 
@@ -70,7 +70,6 @@ C++20 · Boost.Beast · gRPC · Python
 - **BotHive** — self-hosted bot orchestration with BullMQ, sandboxed scripts and Prometheus. [Site](https://ssrjkk.github.io/bothive/) · [Source](https://github.com/ssrjkk/bothive)
 - **Tippy** — USDC economy in Telegram: tips, donation pages, prediction markets and a Base Mini App. [Bot](https://t.me/tippy_on_base_bot) · [Site](https://tippy-egi.pages.dev/) · [Source](https://github.com/ssrjkk/tippy-on-base)
 - **Drafter** — browser AI QA assistant: test plans, cases, automation code and bug reports. Eight providers; local requirement comparison needs no key. [Site](https://ssrjkk.github.io/drafter/) · [Source](https://github.com/ssrjkk/drafter)
-- **EZOffer** — EZOffer showcase: vacancy matching, cover letters and Telegram alerts. GitHub Pages explains the features; submitting applications requires a deployed service and an hh.ru connection. [Site](https://ssrjkk.github.io/ezzoffer/) · [Bot](https://t.me/ezzoffer_bot) · [Source](https://github.com/ssrjkk/ezzoffer)
 - **Harvest** — QA stand for EVM testnets: wallet fleet, scenarios, network health and run reports. [Site](https://ssrjkk.github.io/harvest/) · [Bot](https://t.me/harvest_testnet_bot) · [Source](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — deals, invoices, clients, tasks and analytics for freelance work. [Site](https://ssrjkk.github.io/corvid_crm/) · [Source](https://github.com/ssrjkk/corvid_crm)
 - **Verso** — editorial headless CMS with collections, revisions and a block page builder. [Site](https://ssrjkk.github.io/verso/) · [Source](https://github.com/ssrjkk/verso)
@@ -102,7 +101,6 @@ C++20 · Boost.Beast · gRPC · Python
 - **Wake:** [Whitepaper](https://github.com/ssrjkk/wake/blob/main/WHITEPAPER.md) · [Changelog](https://github.com/ssrjkk/wake/blob/main/CHANGELOG.md) · [Deploy](https://github.com/ssrjkk/wake/blob/main/docs/RAILWAY_DEPLOY.md)
 - **Tippy:** [Whitepaper](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/WHITEPAPER.md) · [User guide](https://github.com/ssrjkk/tippy-on-base/blob/main/docs/USER_GUIDE.md) · [Security](https://github.com/ssrjkk/tippy-on-base/blob/main/SECURITY.md)
 - **Drafter:** [Changelog](https://github.com/ssrjkk/drafter/blob/main/CHANGELOG.md) · [Security](https://github.com/ssrjkk/drafter/blob/main/SECURITY.md) · [Compare requirements](https://github.com/ssrjkk/drafter#working-copies-and-project-backups)
-- **EZOffer:** [About](https://ssrjkk.github.io/ezzoffer/about/) · [FAQ](https://ssrjkk.github.io/ezzoffer/faq/) · [Pricing](https://ssrjkk.github.io/ezzoffer/pricing/)
 - **Harvest:** [Docs](https://ssrjkk.github.io/harvest/docs.html) · [Demo](https://ssrjkk.github.io/harvest/demo.html) · [Changelog](https://github.com/ssrjkk/harvest/blob/main/CHANGELOG.md)
 - **Shroud:** [Protocol](https://ssrjkk.github.io/shroud/protocol.html) · [Security](https://ssrjkk.github.io/shroud/security.html) · [User guide](https://github.com/ssrjkk/shroud/blob/main/USER_GUIDE.md)
 - **Agent Skills:** [Architecture](https://github.com/ssrjkk/agent-skills/blob/main/docs/ARCHITECTURE.md)
@@ -121,7 +119,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 ## Telegram
 
-[@ssrjkk_bot](https://t.me/ssrjkk_bot) · [@waketrade_bot](https://t.me/waketrade_bot) · [@tippy_on_base_bot](https://t.me/tippy_on_base_bot) · [@ezzoffer_bot](https://t.me/ezzoffer_bot) · [@harvest_testnet_bot](https://t.me/harvest_testnet_bot)
+[@ssrjkk_bot](https://t.me/ssrjkk_bot) · [@waketrade_bot](https://t.me/waketrade_bot) · [@tippy_on_base_bot](https://t.me/tippy_on_base_bot) · [@harvest_testnet_bot](https://t.me/harvest_testnet_bot)
 
 ## Stack and contact
 
