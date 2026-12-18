@@ -22,7 +22,7 @@
 | Wake | Volley |
 | --- | --- |
 | <img src="assets/shots/wake.jpg" width="420" alt="Wake — торговый терминал"> | <img src="assets/shots/volley.jpg" width="420" alt="Volley — HTTP load testing"> |
-| Веб-терминал Wake: рынки Lighter, funding и портфель доступны; для входа, копитрейдинга, Predict и AI-агента нужен сейчас недоступный backend. [Сайт](https://wake-7k6.pages.dev) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
+| Интерактивный демотерминал Wake. Восемь учебных рынков, свечной график, стакан и виртуальные сделки без кошелька и реальных денег. [Сайт](https://ssrjkk.github.io/wake/) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
 
 ## Продукты и боты
 

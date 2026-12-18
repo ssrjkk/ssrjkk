@@ -43,15 +43,15 @@ Python · Z3 · FastAPI · gRPC
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://wake-7k6.pages.dev"><img src="assets/shots/wake.jpg" alt="Wake multi-venue trading terminal"></a>
+<a href="https://ssrjkk.github.io/wake/"><img src="assets/shots/wake.jpg" alt="Wake multi-venue trading terminal"></a>
 
 **Wake — multi-venue trading terminal**
 
-Wake web terminal: Lighter markets, funding and portfolio are available; sign-in, copy trading, Predict and the AI agent require the currently unavailable backend.
+Interactive Wake demo with eight simulated markets, candlesticks, an order book and paper trading. No wallet or real funds.
 
 React · FastAPI · PostgreSQL · Telegram
 
-[Site](https://wake-7k6.pages.dev) · [Bot](https://t.me/waketrade_bot) · [Source](https://github.com/ssrjkk/wake)
+[Site](https://ssrjkk.github.io/wake/) · [Bot](https://t.me/waketrade_bot) · [Source](https://github.com/ssrjkk/wake)
 </td>
 <td width="50%" valign="top">
 <a href="https://ssrjkk.github.io/volley/"><img src="assets/shots/volley.jpg" alt="Volley C++20 HTTP load testing"></a>
