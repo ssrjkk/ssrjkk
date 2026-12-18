@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-16T22:54:59.939Z",
-  "catalogueCommit": "f358eef0488c42ec0233f1df96903ba6afdcec56",
+  "capturedAt": "2026-12-18T04:58:12.709Z",
+  "catalogueCommit": "f2ff7b884905673ae83b892b035eae1db02fd7d5",
   "projects": [
     {
       "name": "bothive",
@@ -21,6 +21,28 @@
           "finalUrl": "https://ssrjkk.github.io/bothive/",
           "title": "BotHive BH-8000 — Multi-Bot Orchestration Hardware Rack Console (ssrjkk/bothive)",
           "file": "mobile/bothive.jpg"
+        }
+      ]
+    },
+    {
+      "name": "corte-deli",
+      "site": "https://ssrjkk.github.io/corte-deli/",
+      "captures": [
+        {
+          "device": "desktop",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/corte-deli/",
+          "title": "CORTE — лавка деликатесов",
+          "file": "desktop/corte-deli.jpg"
+        },
+        {
+          "device": "mobile",
+          "result": "captured",
+          "status": 200,
+          "finalUrl": "https://ssrjkk.github.io/corte-deli/",
+          "title": "CORTE — лавка деликатесов",
+          "file": "mobile/corte-deli.jpg"
         }
       ]
     },
@@ -496,11 +518,11 @@
       "finalUrl": "https://github.com/ssrjkk/bothive"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/bothive.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/bothive.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/bothive.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/bothive.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/bothive/blob/main/docs/api.md",
@@ -524,6 +546,34 @@
       "finalUrl": "https://github.com/ssrjkk/bothive/blob/main/docs/deployment.md"
     },
     {
+      "url": "https://github.com/ssrjkk/corte-deli",
+      "kind": "repository",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/corte-deli"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/e923fbfa8219cf2d3cc6a4ba5f22faaa2839b6a7/assets/shots/corte-deli.jpg",
+      "kind": "previous-preview",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/e923fbfa8219cf2d3cc6a4ba5f22faaa2839b6a7/assets/shots/corte-deli.jpg"
+    },
+    {
+      "url": "https://github.com/ssrjkk/corte-deli/blob/main/README.md",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://github.com/ssrjkk/corte-deli/blob/main/README.md"
+    },
+    {
+      "url": "https://ssrjkk.github.io/corte-deli/#/orders",
+      "kind": "documentation",
+      "status": 200,
+      "result": "http-ok",
+      "finalUrl": "https://ssrjkk.github.io/corte-deli/#/orders"
+    },
+    {
       "url": "https://github.com/ssrjkk/fruktovy",
       "kind": "repository",
       "status": 200,
@@ -531,11 +581,11 @@
       "finalUrl": "https://github.com/ssrjkk/fruktovy"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/fruktovy.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/fruktovy.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/fruktovy.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/fruktovy.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/fruktovy/blob/main/README.ru.md",
@@ -552,11 +602,11 @@
       "finalUrl": "https://github.com/ssrjkk/fruktovy/blob/main/AGENT_DEPLOY.md"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/0d9f854a6d9f89fdde181bd7f63052394cde48e7/assets/shots/watix-demo.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/watix-demo.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/0d9f854a6d9f89fdde181bd7f63052394cde48e7/assets/shots/watix-demo.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/watix-demo.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/dn-s-Deli",
@@ -566,11 +616,11 @@
       "finalUrl": "https://github.com/ssrjkk/dn-s-Deli"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/dn-s-Deli.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/dn-s-Deli.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/dn-s-Deli.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/dn-s-Deli.jpg"
     },
     {
       "url": "https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf",
@@ -594,11 +644,11 @@
       "finalUrl": "https://github.com/ssrjkk/raven"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/raven.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/raven.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/raven.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/raven.jpg"
     },
     {
       "url": "https://ssrjkk.github.io/raven/docs/",
@@ -629,11 +679,11 @@
       "finalUrl": "https://github.com/ssrjkk/wake"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/wake.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/wake.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/wake.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/wake.jpg"
     },
     {
       "url": "https://t.me/waketrade_bot",
@@ -671,11 +721,11 @@
       "finalUrl": "https://github.com/ssrjkk/tippy-on-base"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tippy-on-base.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/tippy-on-base.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tippy-on-base.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/tippy-on-base.jpg"
     },
     {
       "url": "https://t.me/tippy_on_base_bot",
@@ -720,11 +770,11 @@
       "finalUrl": "https://github.com/ssrjkk/drafter"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/drafter.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/drafter.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/drafter.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/drafter.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/drafter/blob/main/CHANGELOG.md",
@@ -755,11 +805,11 @@
       "finalUrl": "https://github.com/ssrjkk/harvest"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/harvest.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/harvest.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/harvest.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/harvest.jpg"
     },
     {
       "url": "https://t.me/harvest_testnet_bot",
@@ -797,11 +847,11 @@
       "finalUrl": "https://github.com/ssrjkk/shroud"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/shroud.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/shroud.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/shroud.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/shroud.jpg"
     },
     {
       "url": "https://ssrjkk.github.io/shroud/protocol.html",
@@ -839,11 +889,11 @@
       "finalUrl": "https://github.com/ssrjkk/agent-skills"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/agent-skills.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/agent-skills.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/agent-skills.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/agent-skills.jpg"
     },
     {
       "url": "https://ssrjkk.github.io/agent-skills/academy/library.ru.html",
@@ -888,11 +938,11 @@
       "finalUrl": "https://github.com/ssrjkk/qualix"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qualix.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/qualix.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qualix.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/qualix.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/qualix/blob/main/docs/adr/README.md",
@@ -916,11 +966,11 @@
       "finalUrl": "https://github.com/ssrjkk/qa-arsenal"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qa-arsenal.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/qa-arsenal.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/qa-arsenal.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/qa-arsenal.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/qa-arsenal#quick-start",
@@ -937,11 +987,11 @@
       "finalUrl": "https://github.com/ssrjkk/mobius"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/mobius.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/mobius.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/mobius.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/mobius.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/mobius/blob/main/docs/USAGE.md",
@@ -965,11 +1015,11 @@
       "finalUrl": "https://github.com/ssrjkk/noema"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/noema.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/noema.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/noema.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/noema.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/noema/blob/main/docs/usage-guide.md",
@@ -993,11 +1043,11 @@
       "finalUrl": "https://github.com/ssrjkk/volley"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/volley.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/volley.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/volley.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/volley.jpg"
     },
     {
       "url": "https://ssrjkk.github.io/volley/showcase/",
@@ -1021,11 +1071,11 @@
       "finalUrl": "https://github.com/ssrjkk/b2w-crypto-tg-bot"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/b2w-crypto-tg-bot.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/b2w-crypto-tg-bot.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/b2w-crypto-tg-bot.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/b2w-crypto-tg-bot.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/b2w-crypto-tg-bot/blob/main/docs/architecture.md",
@@ -1049,11 +1099,11 @@
       "finalUrl": "https://github.com/ssrjkk/tt_bot"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tt_bot.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/tt_bot.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/tt_bot.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/tt_bot.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/tt_bot/blob/main/ARCHITECTURE.md",
@@ -1070,11 +1120,11 @@
       "finalUrl": "https://github.com/ssrjkk/twinby-swipe-bot"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/twinby-swipe-bot.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/twinby-swipe-bot.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/twinby-swipe-bot.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/twinby-swipe-bot.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/twinby-swipe-bot/blob/main/AGENT_INTEGRATION_GUIDE.md",
@@ -1098,11 +1148,11 @@
       "finalUrl": "https://github.com/ssrjkk/corvid_crm"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/8968a646e915e23b521620f4d1d1a89da8da7c6c/assets/shots/corvid_crm.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/corvid_crm.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/8968a646e915e23b521620f4d1d1a89da8da7c6c/assets/shots/corvid_crm.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/corvid_crm.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/corvid_crm/blob/main/README.ru.md",
@@ -1119,11 +1169,11 @@
       "finalUrl": "https://github.com/ssrjkk/verso"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/verso.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/verso.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/verso.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/verso.jpg"
     },
     {
       "url": "https://github.com/ssrjkk/verso/blob/main/docs/DECISIONS.md",
@@ -1147,11 +1197,11 @@
       "finalUrl": "https://github.com/ssrjkk/ssrjkk.github.io"
     },
     {
-      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/ssrjkk.github.io.jpg",
+      "url": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/ssrjkk.github.io.jpg",
       "kind": "previous-preview",
       "status": 200,
       "result": "http-ok",
-      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/c509459b84545495dd3b43d6a204204a1bef4a3e/assets/shots/ssrjkk.github.io.jpg"
+      "finalUrl": "https://raw.githubusercontent.com/ssrjkk/ssrjkk/155e4276f1b451d397d5b82c999a5b5d2b83eb9d/assets/shots/ssrjkk.github.io.jpg"
     },
     {
       "url": "https://t.me/ssrjkk_bot",

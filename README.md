@@ -4,6 +4,8 @@
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Bot catalogue](https://t.me/ssrjkk_bot) · [Projects hub](https://ssrjkk.github.io/) · [Русский](README.ru.md)
 
+[Desktop and mobile gallery](PREVIEWS.md)
+
 ---
 
 I build AI tools, full-stack web products and Telegram apps in Python and TypeScript. I take projects from the first prototype through testing and deployment.
@@ -68,7 +70,7 @@ C++20 · Boost.Beast · gRPC · Python
 ## Products and bots
 
 - **BotHive** — self-hosted bot orchestration with BullMQ, sandboxed scripts and Prometheus. [Site](https://ssrjkk.github.io/bothive/) · [Source](https://github.com/ssrjkk/bothive)
-- **Tippy** — USDC economy in Telegram: tips, donation pages, prediction markets and a Base Mini App. [Bot](https://t.me/tippy_on_base_bot) · [Site](https://tippy-egi.pages.dev/) · [Source](https://github.com/ssrjkk/tippy-on-base)
+- **Tippy** (Demo mode, server temporarily unavailable) — USDC economy in Telegram: tips, donation pages, prediction markets and a Base Mini App. [Bot](https://t.me/tippy_on_base_bot) · [Site](https://tippy-egi.pages.dev/) · [Source](https://github.com/ssrjkk/tippy-on-base)
 - **Drafter** — browser AI QA assistant: test plans, cases, automation code and bug reports. Eight providers; local requirement comparison needs no key. [Site](https://ssrjkk.github.io/drafter/) · [Source](https://github.com/ssrjkk/drafter)
 - **Harvest** — QA stand for EVM testnets: wallet fleet, scenarios, network health and run reports. [Site](https://ssrjkk.github.io/harvest/) · [Bot](https://t.me/harvest_testnet_bot) · [Source](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — deals, invoices, clients, tasks and analytics for freelance work. [Site](https://ssrjkk.github.io/corvid_crm/) · [Source](https://github.com/ssrjkk/corvid_crm)

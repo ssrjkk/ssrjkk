@@ -27,7 +27,7 @@
 ## Продукты и боты
 
 - **BotHive** — оркестрация ботов на BullMQ, песочница сценариев и Prometheus. [Сайт](https://ssrjkk.github.io/bothive/) · [Код](https://github.com/ssrjkk/bothive)
-- **Tippy** — USDC-экономика в Telegram: чаевые, донаты, рынки и Base Mini App. [Бот](https://t.me/tippy_on_base_bot) · [Сайт](https://tippy-egi.pages.dev/) · [Код](https://github.com/ssrjkk/tippy-on-base)
+- **Tippy** (Деморежим, сервер временно недоступен) — USDC-экономика в Telegram: чаевые, донаты, рынки и Base Mini App. [Бот](https://t.me/tippy_on_base_bot) · [Сайт](https://tippy-egi.pages.dev/) · [Код](https://github.com/ssrjkk/tippy-on-base)
 - **Drafter** — AI QA-ассистент в браузере: планы, кейсы, код автоматизации и баг-репорты. 8 провайдеров; сравнение требований без ключа. [Сайт](https://ssrjkk.github.io/drafter/) · [Код](https://github.com/ssrjkk/drafter)
 - **Harvest** — QA-стенд для EVM-тестнетов. [Сайт](https://ssrjkk.github.io/harvest/) · [Бот](https://t.me/harvest_testnet_bot) · [Код](https://github.com/ssrjkk/harvest)
 - **Corvid CRM** — сделки, счета, клиенты, задачи и аналитика для фриланса. [Сайт](https://ssrjkk.github.io/corvid_crm/) · [Код](https://github.com/ssrjkk/corvid_crm)
