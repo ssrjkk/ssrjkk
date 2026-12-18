@@ -1,6 +1,6 @@
 # Project previews · Галерея проектов
 
-[Portfolio audit](https://github.com/ssrjkk/ssrjkk.github.io/actions/runs/50228533158) · 2026-12-18 · [Report](assets/shots/preview-report.json)
+Chrome · 2026-12-18 · [Report](assets/shots/preview-report.json)
 
 Tippy is in demo mode. Its server is temporarily unavailable.  
 Tippy работает в деморежиме. Сервер временно недоступен.
@@ -23,7 +23,7 @@ Tippy работает в деморежиме. Сервер временно н
 | [raven](https://ssrjkk.github.io/raven/) | <a href="assets/shots/raven.jpg"><img src="assets/shots/raven.jpg" alt="raven desktop" width="320"></a> | <a href="assets/shots/mobile/raven.jpg"><img src="assets/shots/mobile/raven.jpg" alt="raven mobile" width="92"></a> |
 | [shroud](https://ssrjkk.github.io/shroud/) | <a href="assets/shots/shroud.jpg"><img src="assets/shots/shroud.jpg" alt="shroud desktop" width="320"></a> | <a href="assets/shots/mobile/shroud.jpg"><img src="assets/shots/mobile/shroud.jpg" alt="shroud mobile" width="92"></a> |
 | [ssrjkk.github.io](https://ssrjkk.github.io/) | <a href="assets/shots/ssrjkk.github.io.jpg"><img src="assets/shots/ssrjkk.github.io.jpg" alt="ssrjkk.github.io desktop" width="320"></a> | <a href="assets/shots/mobile/ssrjkk.github.io.jpg"><img src="assets/shots/mobile/ssrjkk.github.io.jpg" alt="ssrjkk.github.io mobile" width="92"></a> |
-| [tippy-on-base](https://tippy-egi.pages.dev/) | <a href="assets/shots/tippy-on-base.jpg"><img src="assets/shots/tippy-on-base.jpg" alt="tippy-on-base desktop" width="320"></a> | <a href="assets/shots/mobile/tippy-on-base.jpg"><img src="assets/shots/mobile/tippy-on-base.jpg" alt="tippy-on-base mobile" width="92"></a> |
+| [tippy-on-base](https://ssrjkk.github.io/tippy/) | <a href="assets/shots/tippy-on-base.jpg"><img src="assets/shots/tippy-on-base.jpg" alt="tippy-on-base desktop" width="320"></a> | <a href="assets/shots/mobile/tippy-on-base.jpg"><img src="assets/shots/mobile/tippy-on-base.jpg" alt="tippy-on-base mobile" width="92"></a> |
 | [tt_bot](https://ssrjkk.github.io/tt_bot/) | <a href="assets/shots/tt_bot.jpg"><img src="assets/shots/tt_bot.jpg" alt="tt_bot desktop" width="320"></a> | <a href="assets/shots/mobile/tt_bot.jpg"><img src="assets/shots/mobile/tt_bot.jpg" alt="tt_bot mobile" width="92"></a> |
 | [twinby-swipe-bot](https://ssrjkk.github.io/twinby-swipe-bot/) | <a href="assets/shots/twinby-swipe-bot.jpg"><img src="assets/shots/twinby-swipe-bot.jpg" alt="twinby-swipe-bot desktop" width="320"></a> | <a href="assets/shots/mobile/twinby-swipe-bot.jpg"><img src="assets/shots/mobile/twinby-swipe-bot.jpg" alt="twinby-swipe-bot mobile" width="92"></a> |
 | [verso](https://ssrjkk.github.io/verso/) | <a href="assets/shots/verso.jpg"><img src="assets/shots/verso.jpg" alt="verso desktop" width="320"></a> | <a href="assets/shots/mobile/verso.jpg"><img src="assets/shots/mobile/verso.jpg" alt="verso mobile" width="92"></a> |
