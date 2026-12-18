@@ -10,7 +10,7 @@ I build AI tools, full-stack web products and Telegram apps in Python and TypeSc
 
 [Engineering case studies](https://ssrjkk.github.io/#selected-work) · [Services and pricing (RU)](https://ssrjkk.github.io/#services) · [Discuss a project](https://t.me/ssrjkk)
 
-**22 catalogue sites · 4 Telegram bots · interface previews**
+**23 catalogue sites · 4 Telegram bots · interface previews**
 
 ## Featured projects
 
@@ -88,6 +88,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 ## Commerce
 
+- **CORTE** — Interactive deli with 210 products, portions sold by weight, delivery rates, simulated payment failures and retries, order fulfilment and inventory. Data stays in the browser. [Demo](https://ssrjkk.github.io/corte-deli/) · [GitHub](https://github.com/ssrjkk/corte-deli)
 - **Fruktovy** — fruit shop storefront: 25 items, search, cart, 3D crate builder and Telegram ordering. [Site](https://ssrjkk.github.io/fruktovy/) · [Source](https://github.com/ssrjkk/fruktovy)
 - **Watix** — watch store demo with search, product pages and a cart. Sample prices; ordering and payments are disabled. [Demo](https://ssrjkk.github.io/watix-demo/)
 - **Dikman’s Deli** — Website for Dikman’s Deli at Sytny Market: menu, pre-orders, office lunches and HoReCa information. [Site](https://dikmansdeli.ru/) · [Menu](https://dikmansdeli.ru/docs/dikmans-deli-menu.pdf) · [Source](https://github.com/ssrjkk/dn-s-Deli)
