@@ -16,13 +16,13 @@
 
 | Raven | Noema |
 | --- | --- |
-| <img src="assets/shots/raven.jpg" width="420" alt="Raven — self-hosted MCP server"> | <img src="assets/shots/noema.jpg" width="420" alt="Главная Noema: 3D-мозг, заголовок и панель песочницы"> |
-| Self-hosted MCP server: 66 инструментов, stdio/HTTP, изоляция workspace и ключ-аутентификация. [Сайт](https://ssrjkk.github.io/raven/) · [Доки](https://ssrjkk.github.io/raven/docs/) · [Код](https://github.com/ssrjkk/raven) | LLM предлагает решение, Z3 проверяет контракт, кандидат выполняется в песочнице. [Сайт](https://ssrjkk.github.io/noema/) · [Код](https://github.com/ssrjkk/noema) |
+| <img src="assets/shots/raven.jpg" width="420" alt="Raven — self-hosted AI assistant"> | <img src="assets/shots/noema.jpg" width="420" alt="Главная Noema: 3D-мозг, заголовок и панель песочницы"> |
+| ИИ-ассистент на своём сервере. Шлюз для 15 каналов связи, веб-панель и агент RavenCode с 66 инструментами. [Сайт](https://ssrjkk.github.io/raven/) · [Доки](https://ssrjkk.github.io/raven/docs/) · [Код](https://github.com/ssrjkk/raven) | LLM предлагает решение, Z3 проверяет контракт, кандидат выполняется в песочнице. [Сайт](https://ssrjkk.github.io/noema/) · [Код](https://github.com/ssrjkk/noema) |
 
 | Wake | Volley |
 | --- | --- |
 | <img src="assets/shots/wake.jpg" width="420" alt="Wake — торговый терминал"> | <img src="assets/shots/volley.jpg" width="420" alt="Volley — HTTP load testing"> |
-| Интерактивный демотерминал Wake. Восемь учебных рынков, свечной график, стакан и виртуальные сделки без кошелька и реальных денег. [Сайт](https://ssrjkk.github.io/wake/) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
+| Терминал для Lighter на React и FastAPI. Бот показывает рыночные данные. В демо восемь учебных рынков, свечной график и виртуальные сделки без кошелька. [Сайт](https://ssrjkk.github.io/wake/) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
 
 ## Продукты и боты
 
@@ -38,7 +38,7 @@
 
 ## Инженерия и исследования
 
-- **Agent Skills** — 121 навык на русском и английском, 20 сквозных проектов с 87 этапами и 24 гайда. Есть учебная библиотека, публичный реестр и Python CLI/SDK. [Учебная библиотека](https://ssrjkk.github.io/agent-skills/academy/library.ru.html) · [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
+- **Agent Skills** — 153 навыка на русском и английском, 20 сквозных проектов с 87 этапами и 24 гайда. Есть учебная библиотека, публичный реестр и Python CLI/SDK. [Учебная библиотека](https://ssrjkk.github.io/agent-skills/academy/library.ru.html) · [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — автоматизация тестирования: unit, integration, API, contract, E2E и security. [Сайт](https://ssrjkk.github.io/qualix/) · [Код](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API/UI/load/DB/Kafka наборы, внешние интеграции отдельно. [Сайт](https://ssrjkk.github.io/qa-arsenal/) · [Код](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android/iOS автоматизация на Appium и pytest. [Сайт](https://ssrjkk.github.io/mobius/) · [Код](https://github.com/ssrjkk/mobius)

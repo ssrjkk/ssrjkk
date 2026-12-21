@@ -21,9 +21,9 @@ I build AI tools, full-stack web products and Telegram apps in Python and TypeSc
 <td width="50%" valign="top">
 <a href="https://ssrjkk.github.io/raven/"><img src="assets/shots/raven.jpg" alt="Raven self-hosted MCP server"></a>
 
-**Raven — self-hosted MCP server**
+**Raven — self-hosted AI assistant**
 
-66 tools over stdio and HTTP, workspace confinement and keyed auth. One process you host yourself, MIT licensed.
+A gateway for 15 messaging channels, a web dashboard and RavenCode, a coding agent with 66 tools. The MCP server supports stdio and HTTP.
 
 Python · FastAPI · MCP · Rust / Go
 
@@ -45,9 +45,9 @@ Python · Z3 · FastAPI · gRPC
 <td width="50%" valign="top">
 <a href="https://ssrjkk.github.io/wake/"><img src="assets/shots/wake.jpg" alt="Wake multi-venue trading terminal"></a>
 
-**Wake — multi-venue trading terminal**
+**Wake — trading terminal for Lighter**
 
-Interactive Wake demo with eight simulated markets, candlesticks, an order book and paper trading. No wallet or real funds.
+React and FastAPI terminal for Lighter with a read-only Telegram bot. The demo offers eight simulated markets, candlesticks and paper trading without a wallet.
 
 React · FastAPI · PostgreSQL · Telegram
 
@@ -81,7 +81,7 @@ C++20 · Boost.Beast · gRPC · Python
 
 ## Engineering and research
 
-- **Agent Skills** — 121 bilingual skills, 20 hands-on project roadmaps with 87 checkpoints and 24 guides. Includes a learning library, public registry, Python CLI and SDK. [Learning library](https://ssrjkk.github.io/agent-skills/academy/library.html) · [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
+- **Agent Skills** — 153 bilingual skills, 20 hands-on project roadmaps with 87 checkpoints and 24 guides. Includes a learning library, public registry, Python CLI and SDK. [Learning library](https://ssrjkk.github.io/agent-skills/academy/library.html) · [Site](https://ssrjkk.github.io/agent-skills/) · [Registry](https://ssrjkk.github.io/agent-skills/skills_catalog.json) · [Roadmaps](https://ssrjkk.github.io/agent-skills/roadmaps.html) · [Guides](https://ssrjkk.github.io/agent-skills/guides.html) · [Source](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — test automation: unit, integration, API, contract, E2E and security checks. [Site](https://ssrjkk.github.io/qualix/) · [Source](https://github.com/ssrjkk/qualix)
 - **QA Arsenal** — API, UI, load, DB and Kafka suites; external integrations run separately. [Site](https://ssrjkk.github.io/qa-arsenal/) · [Source](https://github.com/ssrjkk/qa-arsenal)
 - **Mobius** — Android and iOS automation with Appium, pytest and device pooling. [Site](https://ssrjkk.github.io/mobius/) · [Source](https://github.com/ssrjkk/mobius)
