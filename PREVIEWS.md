@@ -1,6 +1,8 @@
 # Project previews · Галерея проектов
 
-Chrome · 2026-12-18 · [Report](assets/shots/preview-report.json)
+All 23 sites were reviewed in Chrome on 2026-12-21 at both sizes. Wake previews were refreshed. [Original capture report, 2026-12-18](assets/shots/preview-report.json)
+
+21 декабря 2026 года проверены обе версии всех 23 сайтов. Снимки Wake обновлены.
 
 Tippy is in demo mode. Its server is temporarily unavailable.  
 Tippy работает в деморежиме. Сервер временно недоступен.

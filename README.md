@@ -4,7 +4,7 @@
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Bot catalogue](https://t.me/ssrjkk_bot) · [Projects hub](https://ssrjkk.github.io/) · [Русский](README.ru.md)
 
-[Desktop and mobile gallery](PREVIEWS.md)
+[Browse all 23 sites on desktop and mobile](PREVIEWS.md)
 
 ---
 
