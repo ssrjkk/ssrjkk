@@ -2,11 +2,11 @@
 
 > **Языки:** [English](README.md) · [Русский](README.ru.md)
 
-**Независимый инженер-разработчик продуктов**
+**AI & Fullstack-инженер • Python · FastAPI · TypeScript · React**
 
-Создаю AI-инструменты, веб-сервисы и приложения для Telegram. Беру на себя проектирование, разработку, тестирование и запуск. Основные языки — Python и TypeScript.
+Разрабатываю прикладные AI-системы, API, интеграции и fullstack-продукты. В самостоятельных проектах показываю архитектуру, код, тесты и воспроизводимые демо. Витрины и симуляции явно отделены от работающих сервисов.
 
-[Посмотреть кейсы](https://ssrjkk.github.io/#selected-work) · [Услуги и стоимость](https://ssrjkk.github.io/#services) · [Обсудить проект](https://t.me/ssrjkk)
+[Инженерные кейсы](https://ssrjkk.github.io/#selected-work) · [Связаться](https://t.me/ssrjkk) · [Услуги и стоимость](https://ssrjkk.github.io/#services)
 
 [GitHub](https://github.com/ssrjkk) · [Telegram](https://t.me/ssrjkk) · [Каталог-бот](https://t.me/ssrjkk_bot) · [Хаб проектов](https://ssrjkk.github.io/)
 
@@ -14,29 +14,36 @@
 
 ## Главные проекты
 
-| Raven | Noema |
+| Raven — self-hosted AI-ассистент | Noema — нейросимвольная инженерия |
 | --- | --- |
-| <img src="assets/shots/raven.jpg" width="420" alt="Raven — self-hosted AI assistant"> | <img src="assets/shots/noema.jpg" width="420" alt="Главная Noema: 3D-мозг, заголовок и панель песочницы"> |
-| ИИ-ассистент на своём сервере. Шлюз для 15 каналов связи, веб-панель и агент RavenCode с 66 инструментами. [Сайт](https://ssrjkk.github.io/raven/) · [Доки](https://ssrjkk.github.io/raven/docs/) · [Код](https://github.com/ssrjkk/raven) | LLM предлагает решение, Z3 проверяет контракт, кандидат выполняется в песочнице. [Сайт](https://ssrjkk.github.io/noema/) · [Код](https://github.com/ssrjkk/noema) |
+| <img src="assets/shots/raven.jpg" width="420" alt="Raven — self-hosted AI-ассистент"> | <img src="assets/shots/noema.jpg" width="420" alt="Noema — нейросимвольная инженерия"> |
+| 15 каналов, агент с 66 инструментами, гибридный RAG (embeddings + BM25), потоковый шлюз и MCP по stdio/HTTP. Витрина воспроизводит записанные ответы, это не подключённый персональный агент. **Python, FastAPI, MCP.** [Демо обмена](https://ssrjkk.github.io/raven/) · [Доки](https://ssrjkk.github.io/raven/docs/) · [Код](https://github.com/ssrjkk/raven) | Исследовательский прототип: LLM предлагает решение, Z3 проверяет контракт, кандидат запускается в песочнице. Интеграция incident-to-PR не заявлена как готовая к production. **Python, Z3, FastAPI, gRPC.** [Демо](https://ssrjkk.github.io/noema/) · [Руководство](https://github.com/ssrjkk/noema/blob/main/docs/usage-guide.md) · [Код](https://github.com/ssrjkk/noema) |
 
-| Wake | Volley |
+| Drafter — браузерный AI-ассистент | BotHive — self-hosted оркестрация |
 | --- | --- |
-| <img src="assets/shots/wake.jpg" width="420" alt="Wake — торговый терминал"> | <img src="assets/shots/volley.jpg" width="420" alt="Volley — HTTP load testing"> |
-| Терминал для Lighter на React и FastAPI. Бот показывает рыночные данные. В демо восемь учебных рынков, свечной график и виртуальные сделки без кошелька. [Сайт](https://ssrjkk.github.io/wake/) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake) | C++20 async core, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus. [Сайт](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley) |
+| <img src="assets/shots/drafter.jpg" width="420" alt="Drafter — браузерный AI-ассистент"> | <img src="assets/shots/bothive.jpg" width="420" alt="BotHive — self-hosted оркестрация"> |
+| Агентный цикл, анализ кода и структурированные QA-артефакты с восемью LLM-провайдерами. Сравнение требований доступно без ключа; генерация требует ключ провайдера. **React, TypeScript, LLM API, SQLite WASM.** [Демо](https://ssrjkk.github.io/drafter/) · [Код](https://github.com/ssrjkk/drafter) | Управление ботами через очередь, адаптеры платформ, подписанные вебхуки, доверенные сценарии администратора и метрики Prometheus. Публичная страница — витрина self-hosted системы. **Fastify, TypeScript, React, BullMQ, Redis, Prisma.** [Витрина](https://ssrjkk.github.io/bothive/) · [API](https://github.com/ssrjkk/bothive/blob/main/docs/api.md) · [Код](https://github.com/ssrjkk/bothive) |
 
-## Продукты и боты
+| Corvid CRM — fullstack-процессы | Verso CMS — контент и события |
+| --- | --- |
+| <img src="assets/shots/corvid_crm.jpg" width="420" alt="Corvid CRM — fullstack-процессы"> | <img src="assets/shots/verso.jpg" width="420" alt="Verso CMS — контент и события"> |
+| Сделки, счета, клиенты, задачи и аналитика. Подписанный вебхук формы Verso проверяется по HMAC, идемпотентно создаёт лид и уведомляет Telegram. Витрина с демоданными, не облачная CRM. **Next.js, TypeScript, tRPC, Prisma.** [Витрина](https://ssrjkk.github.io/corvid_crm/) · [Код](https://github.com/ssrjkk/corvid_crm) | Headless CMS с коллекциями, версиями, блочным редактором и транзакционным outbox вебхуков с повторами. Формы связаны с подписанным входящим webhook в Corvid. Публичная витрина локальная. **Next.js, TypeScript, tRPC, Prisma, RBAC.** [Витрина](https://ssrjkk.github.io/verso/) · [Код](https://github.com/ssrjkk/verso) |
 
-- **BotHive** — оркестрация ботов на BullMQ, песочница сценариев и Prometheus. [Сайт](https://ssrjkk.github.io/bothive/) · [Код](https://github.com/ssrjkk/bothive)
-- **Tippy** (Деморежим, сервер временно недоступен) — USDC-экономика в Telegram: чаевые, донаты, рынки и Base Mini App. [Бот](https://t.me/tippy_on_base_bot) · [Демо](https://ssrjkk.github.io/tippy/) · [Код](https://github.com/ssrjkk/tippy-on-base)
-- **Drafter** — AI QA-ассистент в браузере: планы, кейсы, код автоматизации и баг-репорты. 8 провайдеров; сравнение требований без ключа. [Сайт](https://ssrjkk.github.io/drafter/) · [Код](https://github.com/ssrjkk/drafter)
+**Сквозная интеграция:** форма Verso → подписанный вебхук с повторами → идемпотентное создание лида Corvid → уведомление в Telegram. [Реализация Corvid](https://github.com/ssrjkk/corvid_crm) · [Модель доставки Verso](https://github.com/ssrjkk/verso).
+
+## Другие продукты и боты
+
+- **Wake** — терминал Lighter на React и FastAPI, Telegram-бот в режиме чтения; демо восьми учебных рынков, свечи и виртуальные сделки без кошелька. [Демо](https://ssrjkk.github.io/wake/) · [Бот](https://t.me/waketrade_bot) · [Код](https://github.com/ssrjkk/wake)
+
+- **Tippy** — прототип USDC-экономики в Telegram: чаевые, донаты, рынки и Base Mini App. Review-демо работает в режиме симуляции, без реальных платежей. [Бот](https://t.me/tippy_on_base_bot) · [Cloudflare review-демо](https://tippy-on-base.pages.dev/review/) · [Статическое демо](https://ssrjkk.github.io/tippy/) · [Код](https://github.com/ssrjkk/tippy-on-base)
 - **Harvest** — QA-стенд для EVM-тестнетов. [Сайт](https://ssrjkk.github.io/harvest/) · [Бот](https://t.me/harvest_testnet_bot) · [Код](https://github.com/ssrjkk/harvest)
-- **Corvid CRM** — сделки, счета, клиенты, задачи и аналитика для фриланса. [Сайт](https://ssrjkk.github.io/corvid_crm/) · [Код](https://github.com/ssrjkk/corvid_crm)
-- **Verso** — редакционный headless CMS с ревизиями и block page builder. [Сайт](https://ssrjkk.github.io/verso/) · [Код](https://github.com/ssrjkk/verso)
 - **B2W Crypto** — Публичные котировки, графики, ручной портфель и локальные алерты. Telegram-уведомления предусмотрены в закрытом пилоте. [Сайт](https://ssrjkk.github.io/b2w-crypto-tg-bot/) · [Код](https://github.com/ssrjkk/b2w-crypto-tg-bot)
 - **TT Bot** — чат-ops мониторинг из Telegram: HTTP/SSL/TCP-пробы и дерево зависимостей с подавлением симптомных алертов. [Сайт](https://ssrjkk.github.io/tt_bot/) · [Код](https://github.com/ssrjkk/tt_bot)
 - **<3** — дейтинг-агент с UI/web vision и экспериментальными API-адаптерами. [Сайт](https://ssrjkk.github.io/twinby-swipe-bot/) · [Код](https://github.com/ssrjkk/twinby-swipe-bot)
 
 ## Инженерия и исследования
+
+- **Volley** — C++20 async core для HTTP-нагрузки, YAML-сценарии, OAuth2/mTLS/Vault, OTLP и Prometheus, Python SDK. [Витрина](https://ssrjkk.github.io/volley/) · [Showcase](https://ssrjkk.github.io/volley/showcase/) · [Код](https://github.com/ssrjkk/volley)
 
 - **Agent Skills** — 153 навыка на русском и английском, 20 сквозных проектов с 87 этапами и 24 гайда. Есть учебная библиотека, публичный реестр и Python CLI/SDK. [Учебная библиотека](https://ssrjkk.github.io/agent-skills/academy/library.ru.html) · [Сайт](https://ssrjkk.github.io/agent-skills/) · [Код](https://github.com/ssrjkk/agent-skills)
 - **Qualix** — автоматизация тестирования: unit, integration, API, contract, E2E и security. [Сайт](https://ssrjkk.github.io/qualix/) · [Код](https://github.com/ssrjkk/qualix)
