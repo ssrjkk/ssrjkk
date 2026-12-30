@@ -72,7 +72,15 @@ def check_links(text: str, base: Path | None = None) -> list[str]:
     html.feed(text)
     targets = [match.group(1).strip() for match in LINK_RE.finditer(text)] + html.targets
     for target in targets:
-        url = urlsplit(target)
+        try:
+            url = urlsplit(target)
+            if url.scheme in {"http", "https"} or url.netloc:
+                if not url.hostname or any(char.isspace() for char in url.netloc):
+                    raise ValueError("missing or malformed host")
+                _ = url.port  # Validate a supplied port without requesting the URL.
+        except ValueError:
+            problems.append(f"некорректная ссылка: {target}")
+            continue
         if url.scheme or url.netloc or not url.path:
             continue
         candidate = (base / unquote(url.path)).resolve()

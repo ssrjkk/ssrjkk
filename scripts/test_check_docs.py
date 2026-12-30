@@ -24,6 +24,11 @@ class LinkTests(unittest.TestCase):
                 self.assertEqual(check_docs.check_links('[external](//example.invalid/path) [anchor](#intro)', docs), [])
                 self.assertEqual(len(check_docs.check_links('[bad](../../outside.md)', docs)), 1)
 
+    def test_malformed_http_preview_links_are_reported_not_ignored(self):
+        for target in ("https://", "http:///missing", "https://[invalid", "https://example.invalid:bad"):
+            with self.subTest(target=target):
+                self.assertEqual(len(check_docs.check_links(f'<img src="{target}">')), 1)
+        self.assertEqual(check_docs.check_links('<img src="https://example.invalid/photo.jpg">'), [])
 
 if __name__ == "__main__":
     unittest.main()
