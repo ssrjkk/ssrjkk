@@ -26,7 +26,9 @@ from __future__ import annotations
 
 import re
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -52,16 +54,37 @@ LINK_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 TAG_RE = re.compile(r"<(/?)([a-zA-Z][a-zA-Z0-9]*)([^>]*?)(/?)>")
 
 
-def check_links(text: str) -> list[str]:
+class HtmlLinks(HTMLParser):
+    """Extract href/src attributes, including the actual README preview images."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.targets: list[str] = []
+
+    def handle_starttag(self, _tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        self.targets.extend(value for name, value in attrs if name in {"src", "href"} and value)
+
+
+def check_links(text: str, base: Path | None = None) -> list[str]:
     problems = []
-    for match in LINK_RE.finditer(text):
-        target = match.group(1).strip()
-        if target.startswith(("http://", "https://", "mailto:", "#", "tel:")):
+    base = ROOT if base is None else base
+    html = HtmlLinks()
+    html.feed(text)
+    targets = [match.group(1).strip() for match in LINK_RE.finditer(text)] + html.targets
+    for target in targets:
+        try:
+            url = urlsplit(target)
+            if url.scheme in {"http", "https"} or url.netloc:
+                if not url.hostname or any(char.isspace() for char in url.netloc):
+                    raise ValueError("missing or malformed host")
+                _ = url.port  # Validate a supplied port without requesting the URL.
+        except ValueError:
+            problems.append(f"некорректная ссылка: {target}")
             continue
-        path_part = target.split("#", 1)[0].split("?", 1)[0]
-        if not path_part:
+        if url.scheme or url.netloc or not url.path:
             continue
-        if not (ROOT / path_part).exists():
+        candidate = (base / unquote(url.path)).resolve()
+        if not candidate.is_relative_to(ROOT) or not candidate.exists():
             problems.append(f"относительная ссылка ведёт в никуда: {target}")
     return problems
 
@@ -102,7 +125,7 @@ def check_placeholders(text: str) -> list[str]:
 def check_file(path: Path) -> list[str]:
     text = path.read_text(encoding="utf-8")
     problems = []
-    for problem in check_links(text):
+    for problem in check_links(text, path.resolve().parent):
         problems.append(f"{path.name}: {problem}")
     for problem in check_html(text):
         problems.append(f"{path.name}: {problem}")
